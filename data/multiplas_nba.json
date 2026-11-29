@@ -1,7 +1,57 @@
 {
   "sport": "nba",
-  "generated_at": "2026-11-28T12:40:47.862169+00:00",
+  "generated_at": "2026-11-29T09:58:55.122590+00:00",
   "multiplas": [
+    {
+      "id": 35,
+      "sport": "nba",
+      "date": "2026-11-29",
+      "pernas_json": "[{\"fixture_id\": 21718209, \"jogo\": \"Memphis Grizzlies vs Los Angeles Lakers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T21:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Ziaire Williams_over\", \"jogador\": \"Ziaire Williams\", \"line\": 1.5, \"odd\": 1.488, \"confianca\": 0.35}, {\"fixture_id\": 21718215, \"jogo\": \"Toronto Raptors vs Denver Nuggets\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T23:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"DeMar DeRozan_over\", \"jogador\": \"DeMar DeRozan\", \"line\": 1.5, \"odd\": 1.581, \"confianca\": 0.35}, {\"fixture_id\": 21718210, \"jogo\": \"San Antonio Spurs vs Boston Celtics\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T21:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Neemias Queta_over\", \"jogador\": \"Neemias Queta\", \"line\": 1.5, \"odd\": 1.602, \"confianca\": 0.35}]",
+      "odd_total": 3.7687498560000003,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-11-29 09:58:55",
+      "pernas": [
+        {
+          "fixture_id": 21718209,
+          "jogo": "Memphis Grizzlies vs Los Angeles Lakers",
+          "league": "NBA",
+          "kickoff_utc": "2026-11-29T21:00:00.000Z",
+          "market": "player_rebounds",
+          "selection": "Ziaire Williams_over",
+          "jogador": "Ziaire Williams",
+          "line": 1.5,
+          "odd": 1.488,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718215,
+          "jogo": "Toronto Raptors vs Denver Nuggets",
+          "league": "NBA",
+          "kickoff_utc": "2026-11-29T23:00:00.000Z",
+          "market": "player_assists",
+          "selection": "DeMar DeRozan_over",
+          "jogador": "DeMar DeRozan",
+          "line": 1.5,
+          "odd": 1.581,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718210,
+          "jogo": "San Antonio Spurs vs Boston Celtics",
+          "league": "NBA",
+          "kickoff_utc": "2026-11-29T21:00:00.000Z",
+          "market": "player_assists",
+          "selection": "Neemias Queta_over",
+          "jogador": "Neemias Queta",
+          "line": 1.5,
+          "odd": 1.602,
+          "confianca": 0.35
+        }
+      ]
+    },
     {
       "id": 33,
       "sport": "nba",
@@ -9,9 +59,9 @@
       "pernas_json": "[{\"fixture_id\": 21718208, \"jogo\": \"Houston Rockets vs Philadelphia 76ers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T01:30:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Anfernee Simons_under\", \"jogador\": \"Anfernee Simons\", \"line\": 2.5, \"odd\": 1.575, \"confianca\": 0.35}, {\"fixture_id\": 21718207, \"jogo\": \"Milwaukee Bucks vs Oklahoma City Thunder\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T01:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Shai Gilgeous-Alexander_under\", \"jogador\": \"Shai Gilgeous-Alexander\", \"line\": 4.5, \"odd\": 1.735, \"confianca\": 0.35}, {\"fixture_id\": 21718206, \"jogo\": \"Chicago Bulls vs Indiana Pacers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T01:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Tre Jones_under\", \"jogador\": \"Tre Jones\", \"line\": 2.5, \"odd\": 1.87, \"confianca\": 0.35}]",
       "odd_total": 5.11000875,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "won",
+      "payout": 51.1000875,
+      "settled_at": "2026-11-29 09:58:54",
       "created_at": "2026-11-28 12:40:47",
       "pernas": [
         {
@@ -649,56 +699,6 @@
           "line": 1.5,
           "odd": 1.649,
           "confianca": 0.3
-        }
-      ]
-    },
-    {
-      "id": 13,
-      "sport": "nba",
-      "date": "2026-11-14",
-      "pernas_json": "[{\"fixture_id\": 21718108, \"jogo\": \"Minnesota Timberwolves vs Chicago Bulls\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-15T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Nic Claxton_over\", \"jogador\": \"Nic Claxton\", \"line\": 1.5, \"odd\": 1.562, \"confianca\": 0.315}, {\"fixture_id\": 21718105, \"jogo\": \"Cleveland Cavaliers vs Dallas Mavericks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-15T00:30:00.000Z\", \"market\": \"player_assists\", \"selection\": \"P.J. Washington_under\", \"jogador\": \"P.J. Washington\", \"line\": 1.5, \"odd\": 1.671, \"confianca\": 0.32}, {\"fixture_id\": 21718106, \"jogo\": \"Miami Heat vs Detroit Pistons\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-15T01:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Duncan Robinson_under\", \"jogador\": \"Duncan Robinson\", \"line\": 2.5, \"odd\": 1.741, \"confianca\": 0.31}]",
-      "odd_total": 2.909211,
-      "stake": 10.0,
-      "status": "won",
-      "payout": 29.09,
-      "settled_at": "2026-11-15 09:21:10",
-      "created_at": "2026-11-14 16:36:47",
-      "pernas": [
-        {
-          "fixture_id": 21718108,
-          "jogo": "Minnesota Timberwolves vs Chicago Bulls",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-15T01:00:00.000Z",
-          "market": "player_assists",
-          "selection": "Nic Claxton_over",
-          "jogador": "Nic Claxton",
-          "line": 1.5,
-          "odd": 1.562,
-          "confianca": 0.315
-        },
-        {
-          "fixture_id": 21718105,
-          "jogo": "Cleveland Cavaliers vs Dallas Mavericks",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-15T00:30:00.000Z",
-          "market": "player_assists",
-          "selection": "P.J. Washington_under",
-          "jogador": "P.J. Washington",
-          "line": 1.5,
-          "odd": 1.671,
-          "confianca": 0.32
-        },
-        {
-          "fixture_id": 21718106,
-          "jogo": "Miami Heat vs Detroit Pistons",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-15T01:00:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Duncan Robinson_under",
-          "jogador": "Duncan Robinson",
-          "line": 2.5,
-          "odd": 1.741,
-          "confianca": 0.31
         }
       ]
     }
