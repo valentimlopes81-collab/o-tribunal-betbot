@@ -1,7 +1,57 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-11-29T09:33:12.928784+00:00",
+  "generated_at": "2026-11-30T11:36:11.808464+00:00",
   "multiplas": [
+    {
+      "id": 36,
+      "sport": "futebol",
+      "date": "2026-11-30",
+      "pernas_json": "[{\"fixture_id\": 558510, \"jogo\": \"Cagliari Calcio vs AC Milan\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-30T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.333, \"confianca\": 0.26125107195130726, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558516, \"jogo\": \"US Lecce vs Atalanta BC\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-30T17:30:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.426, \"confianca\": 0.3412547629662538, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 564763, \"jogo\": \"RCD Espanyol de Barcelona vs Getafe CF\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-11-30T20:00:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 2.5, \"odd\": 1.625, \"confianca\": 0.43055519999999986, \"requer_liquidacao_manual\": false}]",
+      "odd_total": 3.08889425,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-11-30 11:36:11",
+      "pernas": [
+        {
+          "fixture_id": 558510,
+          "jogo": "Cagliari Calcio vs AC Milan",
+          "league": "Serie A (Itália)",
+          "kickoff_utc": "2026-11-30T19:45:00Z",
+          "market": "draw_no_bet",
+          "selection": "away",
+          "line": null,
+          "odd": 1.333,
+          "confianca": 0.26125107195130726,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 558516,
+          "jogo": "US Lecce vs Atalanta BC",
+          "league": "Serie A (Itália)",
+          "kickoff_utc": "2026-11-30T17:30:00Z",
+          "market": "draw_no_bet",
+          "selection": "away",
+          "line": null,
+          "odd": 1.426,
+          "confianca": 0.3412547629662538,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 564763,
+          "jogo": "RCD Espanyol de Barcelona vs Getafe CF",
+          "league": "La Liga (Espanha)",
+          "kickoff_utc": "2026-11-30T20:00:00Z",
+          "market": "over_under",
+          "selection": "under",
+          "line": 2.5,
+          "odd": 1.625,
+          "confianca": 0.43055519999999986,
+          "requer_liquidacao_manual": false
+        }
+      ]
+    },
     {
       "id": 34,
       "sport": "futebol",
@@ -9,9 +59,9 @@
       "pernas_json": "[{\"fixture_id\": 560659, \"jogo\": \"Brighton & Hove Albion FC vs Newcastle United FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-11-29T14:05:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.2, \"confianca\": 0.3425213106371935, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 567363, \"jogo\": \"Gil Vicente FC vs GD Estoril Praia\", \"league\": \"Primeira Liga (Portugal)\", \"kickoff_utc\": \"2026-11-29T18:00:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.294, \"confianca\": 0.3212695523163683, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 565871, \"jogo\": \"TSG 1899 Hoffenheim vs FC Augsburg\", \"league\": \"Bundesliga (Alemanha)\", \"kickoff_utc\": \"2026-11-29T16:30:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.313, \"confianca\": 0.3423986559999999, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558509, \"jogo\": \"US Sassuolo Calcio vs SSC Napoli\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-29T14:00:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.351, \"confianca\": 0.30113032232979736, \"requer_liquidacao_manual\": false}]",
       "odd_total": 2.7544544664,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-11-30 11:36:11",
       "created_at": "2026-11-29 09:33:12",
       "pernas": [
         {
@@ -476,9 +526,9 @@
     }
   ],
   "resumo": {
-    "total": 8,
-    "liquidadas": 7,
+    "total": 9,
+    "liquidadas": 8,
     "ganhas": 3,
-    "win_rate_pct": 42.86
+    "win_rate_pct": 37.5
   }
 }
