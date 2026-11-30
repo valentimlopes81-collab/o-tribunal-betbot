@@ -1,7 +1,57 @@
 {
   "sport": "nba",
-  "generated_at": "2026-11-29T09:58:55.122590+00:00",
+  "generated_at": "2026-11-30T12:20:44.195729+00:00",
   "multiplas": [
+    {
+      "id": 37,
+      "sport": "nba",
+      "date": "2026-11-30",
+      "pernas_json": "[{\"fixture_id\": 21718223, \"jogo\": \"Dallas Mavericks vs Boston Celtics\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-01T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Neemias Queta_over\", \"jogador\": \"Neemias Queta\", \"line\": 1.5, \"odd\": 1.637, \"confianca\": 0.35}, {\"fixture_id\": 21718221, \"jogo\": \"Brooklyn Nets vs Oklahoma City Thunder\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-01T00:30:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Mikel Brown Jr._under\", \"jogador\": \"Mikel Brown Jr.\", \"line\": 2.5, \"odd\": 1.662, \"confianca\": 0.35}, {\"fixture_id\": 21718225, \"jogo\": \"Sacramento Kings vs New Orleans Pelicans\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-01T03:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Herbert Jones_under\", \"jogador\": \"Herbert Jones\", \"line\": 3.5, \"odd\": 1.725, \"confianca\": 0.35}]",
+      "odd_total": 4.6931971500000005,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-11-30 12:20:44",
+      "pernas": [
+        {
+          "fixture_id": 21718223,
+          "jogo": "Dallas Mavericks vs Boston Celtics",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-01T01:00:00.000Z",
+          "market": "player_assists",
+          "selection": "Neemias Queta_over",
+          "jogador": "Neemias Queta",
+          "line": 1.5,
+          "odd": 1.637,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718221,
+          "jogo": "Brooklyn Nets vs Oklahoma City Thunder",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-01T00:30:00.000Z",
+          "market": "player_rebounds",
+          "selection": "Mikel Brown Jr._under",
+          "jogador": "Mikel Brown Jr.",
+          "line": 2.5,
+          "odd": 1.662,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718225,
+          "jogo": "Sacramento Kings vs New Orleans Pelicans",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-01T03:00:00.000Z",
+          "market": "player_rebounds",
+          "selection": "Herbert Jones_under",
+          "jogador": "Herbert Jones",
+          "line": 3.5,
+          "odd": 1.725,
+          "confianca": 0.35
+        }
+      ]
+    },
     {
       "id": 35,
       "sport": "nba",
@@ -9,9 +59,9 @@
       "pernas_json": "[{\"fixture_id\": 21718209, \"jogo\": \"Memphis Grizzlies vs Los Angeles Lakers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T21:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Ziaire Williams_over\", \"jogador\": \"Ziaire Williams\", \"line\": 1.5, \"odd\": 1.488, \"confianca\": 0.35}, {\"fixture_id\": 21718215, \"jogo\": \"Toronto Raptors vs Denver Nuggets\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T23:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"DeMar DeRozan_over\", \"jogador\": \"DeMar DeRozan\", \"line\": 1.5, \"odd\": 1.581, \"confianca\": 0.35}, {\"fixture_id\": 21718210, \"jogo\": \"San Antonio Spurs vs Boston Celtics\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-29T21:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Neemias Queta_over\", \"jogador\": \"Neemias Queta\", \"line\": 1.5, \"odd\": 1.602, \"confianca\": 0.35}]",
       "odd_total": 3.7687498560000003,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-11-30 12:20:44",
       "created_at": "2026-11-29 09:58:55",
       "pernas": [
         {
@@ -649,56 +699,6 @@
           "line": null,
           "odd": 1.658,
           "confianca": 0.32304395053554047
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "sport": "nba",
-      "date": "2026-11-15",
-      "pernas_json": "[{\"fixture_id\": 21718109, \"jogo\": \"Philadelphia 76ers vs Indiana Pacers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-15T18:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Anfernee Simons_over\", \"jogador\": \"Anfernee Simons\", \"line\": 1.5, \"odd\": 1.5, \"confianca\": 0.32999999999999996}, {\"fixture_id\": 21718116, \"jogo\": \"Milwaukee Bucks vs Atlanta Hawks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-16T01:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Nate Ament_under\", \"jogador\": \"Nate Ament\", \"line\": 3.5, \"odd\": 1.649, \"confianca\": 0.31}, {\"fixture_id\": 21718111, \"jogo\": \"LA Clippers vs Charlotte Hornets\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-15T21:30:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Moussa Diabate_over\", \"jogador\": \"Moussa Diabate\", \"line\": 1.5, \"odd\": 1.649, \"confianca\": 0.3}]",
-      "odd_total": 4.0788015,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-11-17 10:12:55",
-      "created_at": "2026-11-15 09:44:22",
-      "pernas": [
-        {
-          "fixture_id": 21718109,
-          "jogo": "Philadelphia 76ers vs Indiana Pacers",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-15T18:00:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Anfernee Simons_over",
-          "jogador": "Anfernee Simons",
-          "line": 1.5,
-          "odd": 1.5,
-          "confianca": 0.32999999999999996
-        },
-        {
-          "fixture_id": 21718116,
-          "jogo": "Milwaukee Bucks vs Atlanta Hawks",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-16T01:00:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Nate Ament_under",
-          "jogador": "Nate Ament",
-          "line": 3.5,
-          "odd": 1.649,
-          "confianca": 0.31
-        },
-        {
-          "fixture_id": 21718111,
-          "jogo": "LA Clippers vs Charlotte Hornets",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-15T21:30:00.000Z",
-          "market": "player_assists",
-          "selection": "Moussa Diabate_over",
-          "jogador": "Moussa Diabate",
-          "line": 1.5,
-          "odd": 1.649,
-          "confianca": 0.3
         }
       ]
     }
