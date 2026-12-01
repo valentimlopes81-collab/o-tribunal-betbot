@@ -1,7 +1,57 @@
 {
   "sport": "nba",
-  "generated_at": "2026-11-30T12:25:39.522748+00:00",
+  "generated_at": "2026-12-01T13:14:43.518232+00:00",
   "multiplas": [
+    {
+      "id": 38,
+      "sport": "nba",
+      "date": "2026-12-01",
+      "pernas_json": "[{\"fixture_id\": 21718230, \"jogo\": \"Houston Rockets vs Toronto Raptors\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-02T01:30:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Ja'Kobe Walter_over\", \"jogador\": \"Ja'Kobe Walter\", \"line\": 1.5, \"odd\": 1.602, \"confianca\": 0.35}, {\"fixture_id\": 21718232, \"jogo\": \"Portland Trail Blazers vs Minnesota Timberwolves\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-02T04:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Terrence Shannon Jr._under\", \"jogador\": \"Terrence Shannon Jr.\", \"line\": 3.5, \"odd\": 1.794, \"confianca\": 0.35}, {\"fixture_id\": 21718229, \"jogo\": \"Chicago Bulls vs New York Knicks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-02T01:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Buddy Hield_under\", \"jogador\": \"Buddy Hield\", \"line\": 3.5, \"odd\": 1.833, \"confianca\": 0.35}]",
+      "odd_total": 5.268020004,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-01 13:14:43",
+      "pernas": [
+        {
+          "fixture_id": 21718230,
+          "jogo": "Houston Rockets vs Toronto Raptors",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-02T01:30:00.000Z",
+          "market": "player_assists",
+          "selection": "Ja'Kobe Walter_over",
+          "jogador": "Ja'Kobe Walter",
+          "line": 1.5,
+          "odd": 1.602,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718232,
+          "jogo": "Portland Trail Blazers vs Minnesota Timberwolves",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-02T04:00:00.000Z",
+          "market": "player_assists",
+          "selection": "Terrence Shannon Jr._under",
+          "jogador": "Terrence Shannon Jr.",
+          "line": 3.5,
+          "odd": 1.794,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718229,
+          "jogo": "Chicago Bulls vs New York Knicks",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-02T01:00:00.000Z",
+          "market": "player_rebounds",
+          "selection": "Buddy Hield_under",
+          "jogador": "Buddy Hield",
+          "line": 3.5,
+          "odd": 1.833,
+          "confianca": 0.35
+        }
+      ]
+    },
     {
       "id": 37,
       "sport": "nba",
@@ -651,62 +701,12 @@
           "confianca": 0.36037499999999995
         }
       ]
-    },
-    {
-      "id": 15,
-      "sport": "nba",
-      "date": "2026-11-16",
-      "pernas_json": "[{\"fixture_id\": 21718119, \"jogo\": \"Cleveland Cavaliers vs Chicago Bulls\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-17T00:00:00.000Z\", \"market\": \"1x2\", \"selection\": \"home\", \"jogador\": null, \"line\": null, \"odd\": 1.282, \"confianca\": 0.32338748337738205}, {\"fixture_id\": 21718122, \"jogo\": \"Miami Heat vs Houston Rockets\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-17T00:30:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Reed Sheppard_under\", \"jogador\": \"Reed Sheppard\", \"line\": 2.5, \"odd\": 1.575, \"confianca\": 0.31}, {\"fixture_id\": 21718124, \"jogo\": \"New Orleans Pelicans vs Golden State Warriors\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-17T01:00:00.000Z\", \"market\": \"1x2\", \"selection\": \"away\", \"jogador\": null, \"line\": null, \"odd\": 1.658, \"confianca\": 0.32304395053554047}]",
-      "odd_total": 3.3477506999999993,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-11-17 10:14:52",
-      "created_at": "2026-11-16 12:05:47",
-      "pernas": [
-        {
-          "fixture_id": 21718119,
-          "jogo": "Cleveland Cavaliers vs Chicago Bulls",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-17T00:00:00.000Z",
-          "market": "1x2",
-          "selection": "home",
-          "jogador": null,
-          "line": null,
-          "odd": 1.282,
-          "confianca": 0.32338748337738205
-        },
-        {
-          "fixture_id": 21718122,
-          "jogo": "Miami Heat vs Houston Rockets",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-17T00:30:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Reed Sheppard_under",
-          "jogador": "Reed Sheppard",
-          "line": 2.5,
-          "odd": 1.575,
-          "confianca": 0.31
-        },
-        {
-          "fixture_id": 21718124,
-          "jogo": "New Orleans Pelicans vs Golden State Warriors",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-17T01:00:00.000Z",
-          "market": "1x2",
-          "selection": "away",
-          "jogador": null,
-          "line": null,
-          "odd": 1.658,
-          "confianca": 0.32304395053554047
-        }
-      ]
     }
   ],
   "resumo": {
     "total": 14,
-    "liquidadas": 13,
+    "liquidadas": 12,
     "ganhas": 5,
-    "win_rate_pct": 38.46
+    "win_rate_pct": 41.67
   }
 }
