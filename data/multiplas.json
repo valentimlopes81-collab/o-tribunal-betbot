@@ -1,6 +1,6 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-11-30T12:04:12.140844+00:00",
+  "generated_at": "2026-12-01T12:29:16.960714+00:00",
   "multiplas": [
     {
       "id": 36,
@@ -9,9 +9,9 @@
       "pernas_json": "[{\"fixture_id\": 558510, \"jogo\": \"Cagliari Calcio vs AC Milan\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-30T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.333, \"confianca\": 0.26125107195130726, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558516, \"jogo\": \"US Lecce vs Atalanta BC\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-30T17:30:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.426, \"confianca\": 0.3412547629662538, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 564763, \"jogo\": \"RCD Espanyol de Barcelona vs Getafe CF\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-11-30T20:00:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 2.5, \"odd\": 1.625, \"confianca\": 0.43055519999999986, \"requer_liquidacao_manual\": false}]",
       "odd_total": 3.08889425,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "won",
+      "payout": 30.8889425,
+      "settled_at": "2026-12-01 12:29:16",
       "created_at": "2026-11-30 11:36:11",
       "pernas": [
         {
@@ -527,8 +527,8 @@
   ],
   "resumo": {
     "total": 9,
-    "liquidadas": 8,
-    "ganhas": 3,
-    "win_rate_pct": 37.5
+    "liquidadas": 9,
+    "ganhas": 4,
+    "win_rate_pct": 44.44
   }
 }
