@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-01T13:12:43.974252+00:00",
+  "generated_at": "2026-12-01T18:07:46.062767+00:00",
   "bankroll": {
     "current": 1027.61,
     "starting": 1000.0,
@@ -10,7 +10,7 @@
     "settled_count": 327,
     "won_count": 164,
     "lost_count": 163,
-    "pending_count": 13
+    "pending_count": 14
   },
   "bankroll_history": [
     {
@@ -470,7 +470,7 @@
       "sport": "nba"
     },
     {
-      "id": 279,
+      "id": 281,
       "date": "2026-12-01",
       "balance": 1027.61499697,
       "bets_placed": 9,
@@ -478,7 +478,7 @@
       "bets_lost": 5,
       "staked": 90.0,
       "profit": -13.730000000000004,
-      "created_at": "2026-12-01 13:00:13",
+      "created_at": "2026-12-01 17:56:31",
       "sport": "nba"
     }
   ],
@@ -534,21 +534,53 @@
     "n_apostas_futuras": 30,
     "n_apostas_historico_usado": 327,
     "banca_atual": 1027.61,
-    "banca_pior_caso_95": 926.6,
-    "perda_var_95": 101.01,
-    "banca_mediana_simulada": 1013.35,
-    "banca_melhor_caso_95": 1102.06,
+    "banca_pior_caso_95": 926.14,
+    "perda_var_95": 101.47,
+    "banca_mediana_simulada": 1012.96,
+    "banca_melhor_caso_95": 1101.32,
     "drawdown_mediano_pct": 5.6,
-    "drawdown_pior_caso_95_pct": 11.5,
+    "drawdown_pior_caso_95_pct": 11.6,
     "prob_perder_metade_banca_pct": 0.0
   },
   "ultima_corrida": {
-    "last_attempt_at": "2026-11-30T12:25:42.401686+00:00",
+    "last_attempt_at": "2026-12-01T13:14:47.352600+00:00",
     "ok": true,
     "error": null
   },
   "aposta_do_dia_id": 713,
   "bets": [
+    {
+      "id": 720,
+      "fixture_id": 21718227,
+      "league": "NBA",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Memphis Grizzlies",
+      "kickoff_utc": "2026-12-02T00:00:00.000Z",
+      "market": "1x2",
+      "selection": "away",
+      "line": null,
+      "model_prob": 0.5714285714285714,
+      "market_odds": 2.5,
+      "implied_prob": 0.4,
+      "edge": 0.17142857142857137,
+      "bookmaker": "fanduel",
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-01 18:07:45",
+      "final_probability": 0.5714285714285714,
+      "confidence": 0.4087825404163333,
+      "tribunal_placar": "5-0",
+      "agentes_disponiveis": "[\"estatisticas_nba\", \"forma_recente_nba\", \"casa_fora_nba\", \"fadiga_calendario_nba\", \"noticias_moral_nba\"]",
+      "agentes_indisponiveis": "[\"arbitro_nba\", \"lesoes_nba\"]",
+      "reasoning": "[\"A aposta é em Memphis Grizzlies a vencer, a odd de 2.5. Modelo de pontos esperados: Philadelphia 76ers 112.7 - 117.0 Memphis Grizzlies. Estima 63.5% de probabilidade para esta seleção. Também conta a favor: Momentum recente (até 5 jogos vs média da época, amostra de 21 jogo(s)): Philadelphia 76ers -5.4 | Memphis Grizzlies -5.9 pontos de diferença/jogo. E, por fim, Fadiga detetada: Memphis Grizzlies está em back-to-back. O Tribunal foi unânime, com confiança de 41% no palpite -- +17.1% acima do que a odd de mercado implica.\"]",
+      "processo_json": "{\"especialistas\": [{\"agente\": \"estatisticas_nba\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.6350373954367238, \"confianca\": 0.5, \"veredito\": \"favoravel\", \"justificacao\": \"Modelo de pontos esperados: Philadelphia 76ers 112.7 - 117.0 Memphis Grizzlies. Estima 63.5% de probabilidade para esta seleção.\"}, {\"agente\": \"forma_recente_nba\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.6320659668652951, \"confianca\": 0.4, \"veredito\": \"neutro\", \"justificacao\": \"Momentum recente (até 5 jogos vs média da época, amostra de 21 jogo(s)): Philadelphia 76ers -5.4 | Memphis Grizzlies -5.9 pontos de diferença/jogo.\"}, {\"agente\": \"casa_fora_nba\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.6760555772549056, \"confianca\": 0.35, \"veredito\": \"favoravel\", \"justificacao\": \"Philadelphia 76ers vence em casa 73% das vezes esta época (11 jogo(s)); Memphis Grizzlies vence fora 91% das vezes (11 jogo(s)).\"}, {\"agente\": \"fadiga_calendario_nba\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.5750373954367238, \"confianca\": 0.4, \"veredito\": \"desfavoravel\", \"justificacao\": \"Fadiga detetada: Memphis Grizzlies está em back-to-back.\"}, {\"agente\": \"arbitro_nba\", \"disponivel\": false, \"aplicavel\": false, \"probabilidade\": null, \"confianca\": 0.0, \"veredito\": \"abstem\", \"justificacao\": \"Ainda não há fonte gratuita confirmada de equipas de arbitragem por jogo da NBA — por ligar.\"}, {\"agente\": \"lesoes_nba\", \"disponivel\": false, \"aplicavel\": false, \"probabilidade\": null, \"confianca\": 0.0, \"veredito\": \"abstem\", \"justificacao\": \"Ainda não há fonte gratuita confirmada de relatórios de lesões diários da NBA — por ligar.\"}, {\"agente\": \"noticias_moral_nba\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.6650373954367238, \"confianca\": 0.25, \"veredito\": \"favoravel\", \"justificacao\": \"Sinais nas notícias: 2 palavra(s)-chave sobre Philadelphia 76ers, 0 sobre Memphis Grizzlies (contagem simples, sem leitura de contexto).\"}], \"jurados\": [{\"jurado\": \"Daryl Morey\", \"probabilidade\": 0.6334474043932845, \"confianca\": 0.46399999999999997, \"veredito\": \"favoravel\", \"justificacao\": \"Daryl Morey: Dou mais peso aos números frios e à eficiência. Ouvi 5 especialista(s) (estatisticas_nba, forma_recente_nba, casa_fora_nba, fadiga_calendario_nba, noticias_moral_nba) e cheguei a 63.3% (vs 40.0% do mercado).\", \"pesos\": {\"estatisticas_nba\": 0.8, \"forma_recente_nba\": 0.52, \"casa_fora_nba\": 0.35, \"fadiga_calendario_nba\": 0.4, \"noticias_moral_nba\": 0.25}}, {\"jurado\": \"Earl Strom\", \"probabilidade\": 0.6331861688854973, \"confianca\": 0.36, \"veredito\": \"favoravel\", \"justificacao\": \"Earl Strom: Olho sobretudo para a arbitragem e a disciplina do jogo. Ouvi 5 especialista(s) (estatisticas_nba, forma_recente_nba, casa_fora_nba, fadiga_calendario_nba, noticias_moral_nba) e cheguei a 63.3% (vs 40.0% do mercado).\", \"pesos\": {\"estatisticas_nba\": 0.4, \"forma_recente_nba\": 0.4, \"casa_fora_nba\": 0.35, \"fadiga_calendario_nba\": 0.4, \"noticias_moral_nba\": 0.25}}, {\"jurado\": \"Bill Walton\", \"probabilidade\": 0.6277363441071011, \"confianca\": 0.42000000000000004, \"veredito\": \"favoravel\", \"justificacao\": \"Bill Walton: Preocupo-me com o estado físico das equipas — sei bem o que é jogar magoado. Ouvi 5 especialista(s) (estatisticas_nba, forma_recente_nba, casa_fora_nba, fadiga_calendario_nba, noticias_moral_nba) e cheguei a 62.8% (vs 40.0% do mercado).\", \"pesos\": {\"estatisticas_nba\": 0.5, \"forma_recente_nba\": 0.4, \"casa_fora_nba\": 0.35, \"fadiga_calendario_nba\": 0.6, \"noticias_moral_nba\": 0.25}}, {\"jurado\": \"Phil Jackson\", \"probabilidade\": 0.6361521100798788, \"confianca\": 0.43600000000000005, \"veredito\": \"favoravel\", \"justificacao\": \"Phil Jackson: Dou valor ao contexto e à energia à volta da equipa. Ouvi 5 especialista(s) (estatisticas_nba, forma_recente_nba, casa_fora_nba, fadiga_calendario_nba, noticias_moral_nba) e cheguei a 63.6% (vs 40.0% do mercado).\", \"pesos\": {\"estatisticas_nba\": 0.5, \"forma_recente_nba\": 0.48, \"casa_fora_nba\": 0.35, \"fadiga_calendario_nba\": 0.4, \"noticias_moral_nba\": 0.45}}, {\"jurado\": \"Gregg Popovich\", \"probabilidade\": 0.6332836018618776, \"confianca\": 0.38, \"veredito\": \"favoravel\", \"justificacao\": \"Gregg Popovich: Sou o mais cético — não me impressiono com números bonitos sem substância. Ouvi 5 especialista(s) (estatisticas_nba, forma_recente_nba, casa_fora_nba, fadiga_calendario_nba, noticias_moral_nba) e cheguei a 63.3% (vs 40.0% do mercado).\", \"pesos\": {\"estatisticas_nba\": 0.5, \"forma_recente_nba\": 0.4, \"casa_fora_nba\": 0.35, \"fadiga_calendario_nba\": 0.4, \"noticias_moral_nba\": 0.25}}], \"presidente\": {\"nome\": \"David Stern\", \"probabilidade_final\": 0.5714285714285714, \"confianca\": 0.4087825404163333, \"desacordo_entre_jurados\": 0.0084, \"placar\": \"5-0\", \"decisao\": \"aposta\"}}",
+      "fase": "preliminar",
+      "revisado_em": null,
+      "sport": "nba",
+      "post_mortem": null
+    },
     {
       "id": 708,
       "fixture_id": 21718231,
