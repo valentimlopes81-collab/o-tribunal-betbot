@@ -1,7 +1,69 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-01T17:51:17.742212+00:00",
+  "generated_at": "2026-12-02T09:44:19.789695+00:00",
   "multiplas": [
+    {
+      "id": 39,
+      "sport": "futebol",
+      "date": "2026-12-02",
+      "pernas_json": "[{\"fixture_id\": 560665, \"jogo\": \"Chelsea FC vs Crystal Palace FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-12-02T19:30:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.27, \"confianca\": 0.391556877579433, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 560663, \"jogo\": \"Liverpool FC vs Sunderland AFC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-12-02T19:30:00Z\", \"market\": \"1x2\", \"selection\": \"home\", \"line\": null, \"odd\": 1.303, \"confianca\": 0.40967053444650603, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 564855, \"jogo\": \"Real Sociedad de Fútbol vs Real Madrid CF\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-12-02T18:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.465, \"confianca\": 0.33608969893422175, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 560670, \"jogo\": \"Newcastle United FC vs Manchester United FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-12-02T20:15:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.806, \"confianca\": 0.4570794175193649, \"requer_liquidacao_manual\": false}]",
+      "odd_total": 4.3782797499,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-02 09:44:19",
+      "pernas": [
+        {
+          "fixture_id": 560665,
+          "jogo": "Chelsea FC vs Crystal Palace FC",
+          "league": "Premier League (Inglaterra)",
+          "kickoff_utc": "2026-12-02T19:30:00Z",
+          "market": "draw_no_bet",
+          "selection": "home",
+          "line": null,
+          "odd": 1.27,
+          "confianca": 0.391556877579433,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 560663,
+          "jogo": "Liverpool FC vs Sunderland AFC",
+          "league": "Premier League (Inglaterra)",
+          "kickoff_utc": "2026-12-02T19:30:00Z",
+          "market": "1x2",
+          "selection": "home",
+          "line": null,
+          "odd": 1.303,
+          "confianca": 0.40967053444650603,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 564855,
+          "jogo": "Real Sociedad de Fútbol vs Real Madrid CF",
+          "league": "La Liga (Espanha)",
+          "kickoff_utc": "2026-12-02T18:00:00Z",
+          "market": "btts",
+          "selection": "yes",
+          "line": null,
+          "odd": 1.465,
+          "confianca": 0.33608969893422175,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 560670,
+          "jogo": "Newcastle United FC vs Manchester United FC",
+          "league": "Premier League (Inglaterra)",
+          "kickoff_utc": "2026-12-02T20:15:00Z",
+          "market": "draw_no_bet",
+          "selection": "home",
+          "line": null,
+          "odd": 1.806,
+          "confianca": 0.4570794175193649,
+          "requer_liquidacao_manual": false
+        }
+      ]
+    },
     {
       "id": 36,
       "sport": "futebol",
@@ -526,7 +588,7 @@
     }
   ],
   "resumo": {
-    "total": 9,
+    "total": 10,
     "liquidadas": 9,
     "ganhas": 4,
     "win_rate_pct": 44.44
