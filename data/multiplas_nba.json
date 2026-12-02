@@ -1,7 +1,57 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-01T18:11:44.897430+00:00",
+  "generated_at": "2026-12-02T10:13:13.225674+00:00",
   "multiplas": [
+    {
+      "id": 40,
+      "sport": "nba",
+      "date": "2026-12-02",
+      "pernas_json": "[{\"fixture_id\": 21718234, \"jogo\": \"Detroit Pistons vs Memphis Grizzlies\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-03T00:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"John Collins_under\", \"jogador\": \"John Collins\", \"line\": 1.5, \"odd\": 1.37, \"confianca\": 0.35}, {\"fixture_id\": 21718240, \"jogo\": \"New Orleans Pelicans vs Los Angeles Lakers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-03T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Zion Williamson_under\", \"jogador\": \"Zion Williamson\", \"line\": 3.5, \"odd\": 1.714, \"confianca\": 0.35}, {\"fixture_id\": 21718238, \"jogo\": \"Milwaukee Bucks vs New York Knicks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-03T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Jaime Jaquez Jr._over\", \"jogador\": \"Jaime Jaquez Jr.\", \"line\": 2.5, \"odd\": 1.725, \"confianca\": 0.35}]",
+      "odd_total": 4.0506105,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-02 10:13:13",
+      "pernas": [
+        {
+          "fixture_id": 21718234,
+          "jogo": "Detroit Pistons vs Memphis Grizzlies",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-03T00:00:00.000Z",
+          "market": "player_assists",
+          "selection": "John Collins_under",
+          "jogador": "John Collins",
+          "line": 1.5,
+          "odd": 1.37,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718240,
+          "jogo": "New Orleans Pelicans vs Los Angeles Lakers",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-03T01:00:00.000Z",
+          "market": "player_assists",
+          "selection": "Zion Williamson_under",
+          "jogador": "Zion Williamson",
+          "line": 3.5,
+          "odd": 1.714,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718238,
+          "jogo": "Milwaukee Bucks vs New York Knicks",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-03T01:00:00.000Z",
+          "market": "player_assists",
+          "selection": "Jaime Jaquez Jr._over",
+          "jogador": "Jaime Jaquez Jr.",
+          "line": 2.5,
+          "odd": 1.725,
+          "confianca": 0.35
+        }
+      ]
+    },
     {
       "id": 38,
       "sport": "nba",
@@ -9,9 +59,9 @@
       "pernas_json": "[{\"fixture_id\": 21718230, \"jogo\": \"Houston Rockets vs Toronto Raptors\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-02T01:30:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Ja'Kobe Walter_over\", \"jogador\": \"Ja'Kobe Walter\", \"line\": 1.5, \"odd\": 1.602, \"confianca\": 0.35}, {\"fixture_id\": 21718232, \"jogo\": \"Portland Trail Blazers vs Minnesota Timberwolves\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-02T04:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Terrence Shannon Jr._under\", \"jogador\": \"Terrence Shannon Jr.\", \"line\": 3.5, \"odd\": 1.794, \"confianca\": 0.35}, {\"fixture_id\": 21718229, \"jogo\": \"Chicago Bulls vs New York Knicks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-02T01:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Buddy Hield_under\", \"jogador\": \"Buddy Hield\", \"line\": 3.5, \"odd\": 1.833, \"confianca\": 0.35}]",
       "odd_total": 5.268020004,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-12-02 10:13:13",
       "created_at": "2026-12-01 13:14:43",
       "pernas": [
         {
@@ -649,56 +699,6 @@
           "line": null,
           "odd": 1.704,
           "confianca": 0.3574272904623772
-        }
-      ]
-    },
-    {
-      "id": 16,
-      "sport": "nba",
-      "date": "2026-11-17",
-      "pernas_json": "[{\"fixture_id\": 21718129, \"jogo\": \"Los Angeles Lakers vs Charlotte Hornets\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-18T04:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Collin Sexton_under\", \"jogador\": \"Collin Sexton\", \"line\": 2.5, \"odd\": 1.556, \"confianca\": 0.32999999999999996}, {\"fixture_id\": 21718128, \"jogo\": \"San Antonio Spurs vs Detroit Pistons\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-18T01:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Devin Vassell_over\", \"jogador\": \"Devin Vassell\", \"line\": 3.5, \"odd\": 1.847, \"confianca\": 0.32}, {\"fixture_id\": 21718126, \"jogo\": \"Toronto Raptors vs New York Knicks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-18T00:30:00.000Z\", \"market\": \"asian_handicap\", \"selection\": \"away\", \"jogador\": null, \"line\": -2.5, \"odd\": 1.87, \"confianca\": 0.36037499999999995}]",
-      "odd_total": 5.3742528400000005,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-11-18 15:43:03",
-      "created_at": "2026-11-17 10:14:52",
-      "pernas": [
-        {
-          "fixture_id": 21718129,
-          "jogo": "Los Angeles Lakers vs Charlotte Hornets",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-18T04:00:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Collin Sexton_under",
-          "jogador": "Collin Sexton",
-          "line": 2.5,
-          "odd": 1.556,
-          "confianca": 0.32999999999999996
-        },
-        {
-          "fixture_id": 21718128,
-          "jogo": "San Antonio Spurs vs Detroit Pistons",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-18T01:00:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Devin Vassell_over",
-          "jogador": "Devin Vassell",
-          "line": 3.5,
-          "odd": 1.847,
-          "confianca": 0.32
-        },
-        {
-          "fixture_id": 21718126,
-          "jogo": "Toronto Raptors vs New York Knicks",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-18T00:30:00.000Z",
-          "market": "asian_handicap",
-          "selection": "away",
-          "jogador": null,
-          "line": -2.5,
-          "odd": 1.87,
-          "confianca": 0.36037499999999995
         }
       ]
     }
