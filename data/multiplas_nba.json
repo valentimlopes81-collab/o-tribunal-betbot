@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-03T12:40:27.054104+00:00",
+  "generated_at": "2026-12-03T12:43:01.426237+00:00",
   "multiplas": [
     {
       "id": 41,
@@ -61,7 +61,7 @@
       "stake": 10.0,
       "status": "lost",
       "payout": 0.0,
-      "settled_at": "2026-12-03 12:40:26",
+      "settled_at": "2026-12-03 12:43:01",
       "created_at": "2026-12-02 10:13:13",
       "pernas": [
         {
