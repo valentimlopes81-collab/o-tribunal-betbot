@@ -1,7 +1,57 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-02T10:13:13.225674+00:00",
+  "generated_at": "2026-12-03T12:40:27.054104+00:00",
   "multiplas": [
+    {
+      "id": 41,
+      "sport": "nba",
+      "date": "2026-12-03",
+      "pernas_json": "[{\"fixture_id\": 21718245, \"jogo\": \"Miami Heat vs Washington Wizards\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-04T00:30:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Klay Thompson_under\", \"jogador\": \"Klay Thompson\", \"line\": 2.5, \"odd\": 1.556, \"confianca\": 0.35}, {\"fixture_id\": 21718246, \"jogo\": \"Chicago Bulls vs Cleveland Cavaliers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-04T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Meleek Thomas_over\", \"jogador\": \"Meleek Thomas\", \"line\": 1.5, \"odd\": 1.769, \"confianca\": 0.35}, {\"fixture_id\": 21718248, \"jogo\": \"Portland Trail Blazers vs Utah Jazz\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-04T03:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Toumani Camara_under\", \"jogador\": \"Toumani Camara\", \"line\": 4.5, \"odd\": 1.893, \"confianca\": 0.35}]",
+      "odd_total": 5.210603652,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-03 12:40:27",
+      "pernas": [
+        {
+          "fixture_id": 21718245,
+          "jogo": "Miami Heat vs Washington Wizards",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-04T00:30:00.000Z",
+          "market": "player_rebounds",
+          "selection": "Klay Thompson_under",
+          "jogador": "Klay Thompson",
+          "line": 2.5,
+          "odd": 1.556,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718246,
+          "jogo": "Chicago Bulls vs Cleveland Cavaliers",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-04T01:00:00.000Z",
+          "market": "player_assists",
+          "selection": "Meleek Thomas_over",
+          "jogador": "Meleek Thomas",
+          "line": 1.5,
+          "odd": 1.769,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718248,
+          "jogo": "Portland Trail Blazers vs Utah Jazz",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-04T03:00:00.000Z",
+          "market": "player_rebounds",
+          "selection": "Toumani Camara_under",
+          "jogador": "Toumani Camara",
+          "line": 4.5,
+          "odd": 1.893,
+          "confianca": 0.35
+        }
+      ]
+    },
     {
       "id": 40,
       "sport": "nba",
@@ -9,9 +59,9 @@
       "pernas_json": "[{\"fixture_id\": 21718234, \"jogo\": \"Detroit Pistons vs Memphis Grizzlies\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-03T00:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"John Collins_under\", \"jogador\": \"John Collins\", \"line\": 1.5, \"odd\": 1.37, \"confianca\": 0.35}, {\"fixture_id\": 21718240, \"jogo\": \"New Orleans Pelicans vs Los Angeles Lakers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-03T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Zion Williamson_under\", \"jogador\": \"Zion Williamson\", \"line\": 3.5, \"odd\": 1.714, \"confianca\": 0.35}, {\"fixture_id\": 21718238, \"jogo\": \"Milwaukee Bucks vs New York Knicks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-03T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Jaime Jaquez Jr._over\", \"jogador\": \"Jaime Jaquez Jr.\", \"line\": 2.5, \"odd\": 1.725, \"confianca\": 0.35}]",
       "odd_total": 4.0506105,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-12-03 12:40:26",
       "created_at": "2026-12-02 10:13:13",
       "pernas": [
         {
@@ -649,56 +699,6 @@
           "line": 2.5,
           "odd": 1.935,
           "confianca": 0.32999999999999996
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "sport": "nba",
-      "date": "2026-11-18",
-      "pernas_json": "[{\"fixture_id\": 21718137, \"jogo\": \"New Orleans Pelicans vs Detroit Pistons\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-19T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Saddiq Bey_over\", \"jogador\": \"Saddiq Bey\", \"line\": 1.5, \"odd\": 1.476, \"confianca\": 0.35}, {\"fixture_id\": 21718139, \"jogo\": \"Denver Nuggets vs Boston Celtics\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-19T02:30:00.000Z\", \"market\": \"1x2\", \"selection\": \"away\", \"jogador\": null, \"line\": null, \"odd\": 1.704, \"confianca\": 0.3572926348761103}, {\"fixture_id\": 21718135, \"jogo\": \"Brooklyn Nets vs Chicago Bulls\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-19T00:30:00.000Z\", \"market\": \"1x2\", \"selection\": \"home\", \"jogador\": null, \"line\": null, \"odd\": 1.704, \"confianca\": 0.3574272904623772}]",
-      "odd_total": 4.285737216,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-11-19 11:03:14",
-      "created_at": "2026-11-18 15:43:03",
-      "pernas": [
-        {
-          "fixture_id": 21718137,
-          "jogo": "New Orleans Pelicans vs Detroit Pistons",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-19T01:00:00.000Z",
-          "market": "player_assists",
-          "selection": "Saddiq Bey_over",
-          "jogador": "Saddiq Bey",
-          "line": 1.5,
-          "odd": 1.476,
-          "confianca": 0.35
-        },
-        {
-          "fixture_id": 21718139,
-          "jogo": "Denver Nuggets vs Boston Celtics",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-19T02:30:00.000Z",
-          "market": "1x2",
-          "selection": "away",
-          "jogador": null,
-          "line": null,
-          "odd": 1.704,
-          "confianca": 0.3572926348761103
-        },
-        {
-          "fixture_id": 21718135,
-          "jogo": "Brooklyn Nets vs Chicago Bulls",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-19T00:30:00.000Z",
-          "market": "1x2",
-          "selection": "home",
-          "jogador": null,
-          "line": null,
-          "odd": 1.704,
-          "confianca": 0.3574272904623772
         }
       ]
     }
