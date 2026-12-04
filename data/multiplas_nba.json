@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-03T12:43:01.426237+00:00",
+  "generated_at": "2026-12-04T11:00:48.159273+00:00",
   "multiplas": [
     {
       "id": 41,
@@ -9,9 +9,9 @@
       "pernas_json": "[{\"fixture_id\": 21718245, \"jogo\": \"Miami Heat vs Washington Wizards\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-04T00:30:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Klay Thompson_under\", \"jogador\": \"Klay Thompson\", \"line\": 2.5, \"odd\": 1.556, \"confianca\": 0.35}, {\"fixture_id\": 21718246, \"jogo\": \"Chicago Bulls vs Cleveland Cavaliers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-04T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Meleek Thomas_over\", \"jogador\": \"Meleek Thomas\", \"line\": 1.5, \"odd\": 1.769, \"confianca\": 0.35}, {\"fixture_id\": 21718248, \"jogo\": \"Portland Trail Blazers vs Utah Jazz\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-04T03:00:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Toumani Camara_under\", \"jogador\": \"Toumani Camara\", \"line\": 4.5, \"odd\": 1.893, \"confianca\": 0.35}]",
       "odd_total": 5.210603652,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-12-04 11:00:48",
       "created_at": "2026-12-03 12:40:27",
       "pernas": [
         {
@@ -651,62 +651,12 @@
           "confianca": 0.32499999999999996
         }
       ]
-    },
-    {
-      "id": 18,
-      "sport": "nba",
-      "date": "2026-11-19",
-      "pernas_json": "[{\"fixture_id\": 21718145, \"jogo\": \"Minnesota Timberwolves vs New York Knicks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-20T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Karl-Anthony Towns_over\", \"jogador\": \"Karl-Anthony Towns\", \"line\": 3.5, \"odd\": 1.82, \"confianca\": 0.33999999999999997}, {\"fixture_id\": 21718144, \"jogo\": \"Milwaukee Bucks vs Portland Trail Blazers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-20T01:00:00.000Z\", \"market\": \"asian_handicap\", \"selection\": \"away\", \"jogador\": null, \"line\": -9.5, \"odd\": 1.87, \"confianca\": 0.36001799999999995}, {\"fixture_id\": 21718146, \"jogo\": \"San Antonio Spurs vs LA Clippers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-20T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Devin Vassell_over\", \"jogador\": \"Devin Vassell\", \"line\": 2.5, \"odd\": 1.935, \"confianca\": 0.32999999999999996}]",
-      "odd_total": 6.585579000000001,
-      "stake": 10.0,
-      "status": "won",
-      "payout": 65.85579000000001,
-      "settled_at": "2026-11-20 16:07:27",
-      "created_at": "2026-11-19 11:03:14",
-      "pernas": [
-        {
-          "fixture_id": 21718145,
-          "jogo": "Minnesota Timberwolves vs New York Knicks",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-20T01:00:00.000Z",
-          "market": "player_assists",
-          "selection": "Karl-Anthony Towns_over",
-          "jogador": "Karl-Anthony Towns",
-          "line": 3.5,
-          "odd": 1.82,
-          "confianca": 0.33999999999999997
-        },
-        {
-          "fixture_id": 21718144,
-          "jogo": "Milwaukee Bucks vs Portland Trail Blazers",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-20T01:00:00.000Z",
-          "market": "asian_handicap",
-          "selection": "away",
-          "jogador": null,
-          "line": -9.5,
-          "odd": 1.87,
-          "confianca": 0.36001799999999995
-        },
-        {
-          "fixture_id": 21718146,
-          "jogo": "San Antonio Spurs vs LA Clippers",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-20T01:00:00.000Z",
-          "market": "player_assists",
-          "selection": "Devin Vassell_over",
-          "jogador": "Devin Vassell",
-          "line": 2.5,
-          "odd": 1.935,
-          "confianca": 0.32999999999999996
-        }
-      ]
     }
   ],
   "resumo": {
-    "total": 14,
+    "total": 13,
     "liquidadas": 12,
-    "ganhas": 5,
-    "win_rate_pct": 41.67
+    "ganhas": 4,
+    "win_rate_pct": 33.33
   }
 }
