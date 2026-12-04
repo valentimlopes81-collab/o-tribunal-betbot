@@ -1,7 +1,57 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-03T12:02:56.471387+00:00",
+  "generated_at": "2026-12-04T10:44:53.138846+00:00",
   "multiplas": [
+    {
+      "id": 42,
+      "sport": "futebol",
+      "date": "2026-12-04",
+      "pernas_json": "[{\"fixture_id\": 558502, \"jogo\": \"Bologna FC 1909 vs AS Roma\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-12-04T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.333, \"confianca\": 0.4043079947739432, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558812, \"jogo\": \"Telstar 1963 vs FC Groningen\", \"league\": \"Eredivisie (Países Baixos)\", \"kickoff_utc\": \"2026-12-04T19:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.444, \"confianca\": 0.3450521359999999, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559609, \"jogo\": \"Toulouse FC vs Paris Saint-Germain FC\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-04T19:45:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 3.5, \"odd\": 1.833, \"confianca\": 0.3858885832965317, \"requer_liquidacao_manual\": false}]",
+      "odd_total": 3.5282537159999996,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-04 10:44:53",
+      "pernas": [
+        {
+          "fixture_id": 558502,
+          "jogo": "Bologna FC 1909 vs AS Roma",
+          "league": "Serie A (Itália)",
+          "kickoff_utc": "2026-12-04T19:45:00Z",
+          "market": "draw_no_bet",
+          "selection": "away",
+          "line": null,
+          "odd": 1.333,
+          "confianca": 0.4043079947739432,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 558812,
+          "jogo": "Telstar 1963 vs FC Groningen",
+          "league": "Eredivisie (Países Baixos)",
+          "kickoff_utc": "2026-12-04T19:00:00Z",
+          "market": "btts",
+          "selection": "yes",
+          "line": null,
+          "odd": 1.444,
+          "confianca": 0.3450521359999999,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 559609,
+          "jogo": "Toulouse FC vs Paris Saint-Germain FC",
+          "league": "Ligue 1 (França)",
+          "kickoff_utc": "2026-12-04T19:45:00Z",
+          "market": "over_under",
+          "selection": "under",
+          "line": 3.5,
+          "odd": 1.833,
+          "confianca": 0.3858885832965317,
+          "requer_liquidacao_manual": false
+        }
+      ]
+    },
     {
       "id": 39,
       "sport": "futebol",
@@ -588,7 +638,7 @@
     }
   ],
   "resumo": {
-    "total": 10,
+    "total": 11,
     "liquidadas": 10,
     "ganhas": 4,
     "win_rate_pct": 40.0
