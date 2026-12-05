@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-04T11:00:48.159273+00:00",
+  "generated_at": "2026-12-05T15:18:14.962484+00:00",
   "multiplas": [
     {
       "id": 41,
@@ -601,62 +601,12 @@
           "confianca": 0.35
         }
       ]
-    },
-    {
-      "id": 19,
-      "sport": "nba",
-      "date": "2026-11-20",
-      "pernas_json": "[{\"fixture_id\": 21718148, \"jogo\": \"Brooklyn Nets vs Orlando Magic\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-21T00:30:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Mikel Brown Jr._under\", \"jogador\": \"Mikel Brown Jr.\", \"line\": 2.5, \"odd\": 1.565, \"confianca\": 0.3}, {\"fixture_id\": 21718147, \"jogo\": \"Atlanta Hawks vs Charlotte Hornets\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-21T00:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Moussa Diabate_under\", \"jogador\": \"Moussa Diabate\", \"line\": 2.5, \"odd\": 1.565, \"confianca\": 0.32}, {\"fixture_id\": 21718151, \"jogo\": \"Chicago Bulls vs Washington Wizards\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-21T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Nic Claxton_over\", \"jogador\": \"Nic Claxton\", \"line\": 1.5, \"odd\": 1.581, \"confianca\": 0.32499999999999996}]",
-      "odd_total": 3.8722247249999997,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-11-21 22:30:01",
-      "created_at": "2026-11-20 16:07:27",
-      "pernas": [
-        {
-          "fixture_id": 21718148,
-          "jogo": "Brooklyn Nets vs Orlando Magic",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-21T00:30:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Mikel Brown Jr._under",
-          "jogador": "Mikel Brown Jr.",
-          "line": 2.5,
-          "odd": 1.565,
-          "confianca": 0.3
-        },
-        {
-          "fixture_id": 21718147,
-          "jogo": "Atlanta Hawks vs Charlotte Hornets",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-21T00:00:00.000Z",
-          "market": "player_assists",
-          "selection": "Moussa Diabate_under",
-          "jogador": "Moussa Diabate",
-          "line": 2.5,
-          "odd": 1.565,
-          "confianca": 0.32
-        },
-        {
-          "fixture_id": 21718151,
-          "jogo": "Chicago Bulls vs Washington Wizards",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-21T01:00:00.000Z",
-          "market": "player_assists",
-          "selection": "Nic Claxton_over",
-          "jogador": "Nic Claxton",
-          "line": 1.5,
-          "odd": 1.581,
-          "confianca": 0.32499999999999996
-        }
-      ]
     }
   ],
   "resumo": {
-    "total": 13,
-    "liquidadas": 12,
+    "total": 12,
+    "liquidadas": 11,
     "ganhas": 4,
-    "win_rate_pct": 33.33
+    "win_rate_pct": 36.36
   }
 }
