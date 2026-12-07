@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-07T16:45:55.405593+00:00",
+  "generated_at": "2026-12-07T16:51:47.279247+00:00",
   "bankroll": {
     "current": 913.01,
     "starting": 1000.0,
@@ -606,12 +606,12 @@
     "n_apostas_futuras": 30,
     "n_apostas_historico_usado": 369,
     "banca_atual": 913.01,
-    "banca_pior_caso_95": 802.5,
-    "perda_var_95": 110.51,
-    "banca_mediana_simulada": 893.72,
-    "banca_melhor_caso_95": 979.74,
-    "drawdown_mediano_pct": 6.5,
-    "drawdown_pior_caso_95_pct": 13.6,
+    "banca_pior_caso_95": 805.7,
+    "perda_var_95": 107.31,
+    "banca_mediana_simulada": 894.17,
+    "banca_melhor_caso_95": 981.18,
+    "drawdown_mediano_pct": 6.6,
+    "drawdown_pior_caso_95_pct": 13.2,
     "prob_perder_metade_banca_pct": 0.0
   },
   "ultima_corrida": {
