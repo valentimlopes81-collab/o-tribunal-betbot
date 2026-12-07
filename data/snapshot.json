@@ -1,6 +1,6 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-07T16:07:08.840427+00:00",
+  "generated_at": "2026-12-07T16:08:10.304497+00:00",
   "bankroll": {
     "current": 1080.78,
     "starting": 1000.0,
@@ -10,7 +10,7 @@
     "settled_count": 178,
     "won_count": 105,
     "lost_count": 73,
-    "pending_count": 4
+    "pending_count": 3
   },
   "bankroll_history": [
     {
@@ -615,16 +615,16 @@
     "n_apostas_futuras": 30,
     "n_apostas_historico_usado": 178,
     "banca_atual": 1080.78,
-    "banca_pior_caso_95": 1019.24,
-    "perda_var_95": 61.54,
-    "banca_mediana_simulada": 1104.56,
-    "banca_melhor_caso_95": 1188.25,
+    "banca_pior_caso_95": 1022.49,
+    "perda_var_95": 58.29,
+    "banca_mediana_simulada": 1106.21,
+    "banca_melhor_caso_95": 1187.64,
     "drawdown_mediano_pct": 3.7,
     "drawdown_pior_caso_95_pct": 8.2,
     "prob_perder_metade_banca_pct": 0.0
   },
   "ultima_corrida": {
-    "last_attempt_at": "2026-12-07T12:05:51.384761+00:00",
+    "last_attempt_at": "2026-12-07T16:07:32.670244+00:00",
     "ok": true,
     "error": null
   },
@@ -742,7 +742,7 @@
       "edge": 0.05677272638788755,
       "bookmaker": "fanduel",
       "stake": 10.0,
-      "status": "pending",
+      "status": "cancelado",
       "payout": null,
       "settled_at": null,
       "created_at": "2026-12-07 12:05:29",
@@ -751,10 +751,10 @@
       "tribunal_placar": "4-0",
       "agentes_disponiveis": "[\"estatisticas\", \"fadiga_calendario\", \"arbitro\", \"lesoes\", \"noticias_moral\"]",
       "agentes_indisponiveis": "[\"forma_recente\", \"casa_fora\"]",
-      "reasoning": "[\"A aposta é em menos de 2.5 golos no total do jogo, a odd de 1.943. Modelo Poisson/Dixon-Coles estima 57.1% de probabilidade para esta seleção, face a 51.5% implícita pela odd de mercado. Também conta a favor: Ausências confirmadas: 2 em Venezia FC, 5 em US Sassuolo Calcio. E, por fim, Ambas as equipas tiveram descanso normal antes deste jogo. 4 dos 5 jurados votaram a favor (os restantes ficaram neutros), com confiança de 38% no palpite -- +5.7% acima do que a odd de mercado implica.\"]",
+      "reasoning": "[\"Valor desapareceu na revisão de última hora (margem=+5.9%, confiança=23%).\"]",
       "processo_json": "{\"especialistas\": [{\"agente\": \"estatisticas\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.5714407655026585, \"confianca\": 0.6465000000000001, \"veredito\": \"favoravel\", \"justificacao\": \"Modelo Poisson/Dixon-Coles estima 57.1% de probabilidade para esta seleção, face a 51.5% implícita pela odd de mercado.\"}, {\"agente\": \"forma_recente\", \"disponivel\": false, \"aplicavel\": false, \"probabilidade\": null, \"confianca\": 0.0, \"veredito\": \"abstem\", \"justificacao\": \"Agente de forma recente só avalia 1X2/dupla hipótese/draw-no-bet nesta versão.\"}, {\"agente\": \"casa_fora\", \"disponivel\": false, \"aplicavel\": false, \"probabilidade\": null, \"confianca\": 0.0, \"veredito\": \"abstem\", \"justificacao\": \"Agente casa/fora só avalia 1X2/dupla hipótese/draw-no-bet nesta versão.\"}, {\"agente\": \"fadiga_calendario\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.5714407655026585, \"confianca\": 0.2, \"veredito\": \"neutro\", \"justificacao\": \"Ambas as equipas tiveram descanso normal antes deste jogo.\"}, {\"agente\": \"arbitro\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.5714407655026585, \"confianca\": 0.16999999999999998, \"veredito\": \"neutro\", \"justificacao\": \"Árbitro: Daniele Doveri (1 jogos no histórico). Média de 0.0 cartões à casa vs. 1.0 a quem joga fora — viés de arbitragem a favor da casa (estudo conhecido).\"}, {\"agente\": \"lesoes\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.5714407655026585, \"confianca\": 0.45, \"veredito\": \"neutro\", \"justificacao\": \"Ausências confirmadas: 2 em Venezia FC, 5 em US Sassuolo Calcio.\"}, {\"agente\": \"noticias_moral\", \"disponivel\": true, \"aplicavel\": true, \"probabilidade\": 0.5714407655026585, \"confianca\": 0.15, \"veredito\": \"neutro\", \"justificacao\": \"Sem sinais claros de crise ou bom momento em nenhuma das equipas nas notícias recentes.\"}], \"jurados\": [{\"jurado\": \"Marquês de Pombal\", \"probabilidade\": 0.5714407655026587, \"confianca\": 0.40088, \"veredito\": \"favoravel\", \"justificacao\": \"Marquês de Pombal: Dou mais peso aos números frios. Ouvi 5 especialista(s) (estatisticas, fadiga_calendario, arbitro, lesoes, noticias_moral) e cheguei a 57.1% (vs 51.5% do mercado).\", \"pesos\": {\"estatisticas\": 1.034, \"fadiga_calendario\": 0.2, \"arbitro\": 0.17, \"lesoes\": 0.45, \"noticias_moral\": 0.15}}, {\"jurado\": \"Luís Godinho\", \"probabilidade\": 0.5714407655026585, \"confianca\": 0.32464, \"veredito\": \"favoravel\", \"justificacao\": \"Luís Godinho: Olho sobretudo para o árbitro e a disciplina do jogo. Ouvi 5 especialista(s) (estatisticas, fadiga_calendario, arbitro, lesoes, noticias_moral) e cheguei a 57.1% (vs 51.5% do mercado).\", \"pesos\": {\"estatisticas\": 0.517, \"fadiga_calendario\": 0.2, \"arbitro\": 0.306, \"lesoes\": 0.45, \"noticias_moral\": 0.15}}, {\"jurado\": \"D. Afonso Henriques\", \"probabilidade\": 0.5714407655026585, \"confianca\": 0.41530000000000006, \"veredito\": \"favoravel\", \"justificacao\": \"D. Afonso Henriques: Preocupo-me com o estado físico das equipas. Ouvi 5 especialista(s) (estatisticas, fadiga_calendario, arbitro, lesoes, noticias_moral) e cheguei a 57.1% (vs 51.5% do mercado).\", \"pesos\": {\"estatisticas\": 0.647, \"fadiga_calendario\": 0.3, \"arbitro\": 0.17, \"lesoes\": 0.81, \"noticias_moral\": 0.15}}, {\"jurado\": \"Padre António Vieira\", \"probabilidade\": 0.5714407655026585, \"confianca\": 0.3473, \"veredito\": \"favoravel\", \"justificacao\": \"Padre António Vieira: Dou valor ao contexto e ao ambiente à volta da equipa. Ouvi 5 especialista(s) (estatisticas, fadiga_calendario, arbitro, lesoes, noticias_moral) e cheguei a 57.1% (vs 51.5% do mercado).\", \"pesos\": {\"estatisticas\": 0.647, \"fadiga_calendario\": 0.2, \"arbitro\": 0.17, \"lesoes\": 0.45, \"noticias_moral\": 0.27}}, {\"jurado\": \"Inquisidor\", \"probabilidade\": 0.5714407655026585, \"confianca\": 0.3233, \"veredito\": \"neutro\", \"justificacao\": \"Inquisidor: Sou o mais cético — só valido quando o sinal é mesmo forte em todos os lados. Ouvi 5 especialista(s) (estatisticas, fadiga_calendario, arbitro, lesoes, noticias_moral) e cheguei a 57.1% (vs 51.5% do mercado).\", \"pesos\": {\"estatisticas\": 0.647, \"fadiga_calendario\": 0.2, \"arbitro\": 0.17, \"lesoes\": 0.45, \"noticias_moral\": 0.15}}], \"presidente\": {\"nome\": \"D. João II\", \"probabilidade_final\": 0.5714407655026585, \"confianca\": 0.37931134799999994, \"desacordo_entre_jurados\": 0.0, \"placar\": \"4-0\", \"decisao\": \"aposta\"}}",
       "fase": "preliminar",
-      "revisado_em": null,
+      "revisado_em": "2026-12-07T16:07:43.815354+00:00",
       "sport": "futebol",
       "post_mortem": null
     },
