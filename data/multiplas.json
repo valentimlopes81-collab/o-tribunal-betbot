@@ -1,7 +1,69 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-07T16:08:26.412119+00:00",
+  "generated_at": "2026-12-08T10:13:33.562450+00:00",
   "multiplas": [
+    {
+      "id": 47,
+      "sport": "futebol",
+      "date": "2026-12-08",
+      "pernas_json": "[{\"fixture_id\": 575420, \"jogo\": \"Manchester United FC vs RB Leipzig\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-08T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.294, \"confianca\": 0.29790960591133003, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 575419, \"jogo\": \"AS Roma vs Sporting Clube de Portugal\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-08T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.5, \"confianca\": 0.40788356621078037, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 575416, \"jogo\": \"Aston Villa FC vs Paris Saint-Germain FC\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-08T20:00:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.538, \"confianca\": 0.42975600547651316, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 575415, \"jogo\": \"FC Barcelona vs Manchester City FC\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-08T20:00:00Z\", \"market\": \"1x2\", \"selection\": \"home\", \"line\": null, \"odd\": 2.0, \"confianca\": 0.41325165365322647, \"requer_liquidacao_manual\": false}]",
+      "odd_total": 5.970516,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-08 10:13:33",
+      "pernas": [
+        {
+          "fixture_id": 575420,
+          "jogo": "Manchester United FC vs RB Leipzig",
+          "league": "UEFA Champions League",
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "market": "btts",
+          "selection": "yes",
+          "line": null,
+          "odd": 1.294,
+          "confianca": 0.29790960591133003,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 575419,
+          "jogo": "AS Roma vs Sporting Clube de Portugal",
+          "league": "UEFA Champions League",
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "market": "btts",
+          "selection": "yes",
+          "line": null,
+          "odd": 1.5,
+          "confianca": 0.40788356621078037,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 575416,
+          "jogo": "Aston Villa FC vs Paris Saint-Germain FC",
+          "league": "UEFA Champions League",
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "market": "draw_no_bet",
+          "selection": "away",
+          "line": null,
+          "odd": 1.538,
+          "confianca": 0.42975600547651316,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 575415,
+          "jogo": "FC Barcelona vs Manchester City FC",
+          "league": "UEFA Champions League",
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "market": "1x2",
+          "selection": "home",
+          "line": null,
+          "odd": 2.0,
+          "confianca": 0.41325165365322647,
+          "requer_liquidacao_manual": false
+        }
+      ]
+    },
     {
       "id": 45,
       "sport": "futebol",
@@ -9,9 +71,9 @@
       "pernas_json": "[{\"fixture_id\": 564769, \"jogo\": \"Sevilla FC vs Málaga CF\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-12-07T20:00:00Z\", \"market\": \"1x2\", \"selection\": \"home\", \"line\": null, \"odd\": 1.455, \"confianca\": 0.42522565108227733, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558503, \"jogo\": \"ACF Fiorentina vs Cagliari Calcio\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-12-07T19:45:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 2.5, \"odd\": 2.06, \"confianca\": 0.33801766799999994, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 567367, \"jogo\": \"FC Alverca vs Moreirense FC\", \"league\": \"Primeira Liga (Portugal)\", \"kickoff_utc\": \"2026-12-07T20:15:00Z\", \"market\": \"over_under\", \"selection\": \"over\", \"line\": 2.5, \"odd\": 2.2, \"confianca\": 0.3302154239999999, \"requer_liquidacao_manual\": false}]",
       "odd_total": 6.594060000000001,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-12-08 10:13:32",
       "created_at": "2026-12-07 12:05:46",
       "pernas": [
         {
@@ -570,56 +632,6 @@
           "line": null,
           "odd": 1.625,
           "confianca": 0.4096551662107803,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "sport": "futebol",
-      "date": "2026-11-23",
-      "pernas_json": "[{\"fixture_id\": 558519, \"jogo\": \"AC Monza vs ACF Fiorentina\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-23T19:45:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.513, \"confianca\": 0.3566018399999999, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 564757, \"jogo\": \"Levante UD vs Elche CF\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-11-23T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.571, \"confianca\": 0.3356204799999999, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 560649, \"jogo\": \"Brentford FC vs Everton FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-11-23T20:00:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.641, \"confianca\": 0.3608534698520306, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 3.9005306429999993,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-11-24 09:45:23",
-      "created_at": "2026-11-23 07:41:31",
-      "pernas": [
-        {
-          "fixture_id": 558519,
-          "jogo": "AC Monza vs ACF Fiorentina",
-          "league": "Serie A (Itália)",
-          "kickoff_utc": "2026-11-23T19:45:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.513,
-          "confianca": 0.3566018399999999,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 564757,
-          "jogo": "Levante UD vs Elche CF",
-          "league": "La Liga (Espanha)",
-          "kickoff_utc": "2026-11-23T20:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.571,
-          "confianca": 0.3356204799999999,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 560649,
-          "jogo": "Brentford FC vs Everton FC",
-          "league": "Premier League (Inglaterra)",
-          "kickoff_utc": "2026-11-23T20:00:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.641,
-          "confianca": 0.3608534698520306,
           "requer_liquidacao_manual": false
         }
       ]
