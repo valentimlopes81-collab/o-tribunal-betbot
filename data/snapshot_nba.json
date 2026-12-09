@@ -1,16 +1,16 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-08T11:20:51.289619+00:00",
+  "generated_at": "2026-12-09T11:55:32.957440+00:00",
   "bankroll": {
-    "current": 913.82,
+    "current": 912.43,
     "starting": 1000.0,
-    "profit": -86.18,
-    "roi_pct": -2.3,
-    "win_rate_pct": 49.07,
-    "settled_count": 375,
-    "won_count": 184,
-    "lost_count": 191,
-    "pending_count": 5
+    "profit": -87.57,
+    "roi_pct": -2.31,
+    "win_rate_pct": 49.08,
+    "settled_count": 379,
+    "won_count": 186,
+    "lost_count": 193,
+    "pending_count": 1
   },
   "bankroll_history": [
     {
@@ -564,74 +564,86 @@
       "profit": 10.806939999999997,
       "created_at": "2026-12-08 11:17:28",
       "sport": "nba"
+    },
+    {
+      "id": 322,
+      "date": "2026-12-09",
+      "balance": 912.43193697,
+      "bets_placed": 4,
+      "bets_won": 2,
+      "bets_lost": 2,
+      "staked": 40.0,
+      "profit": -1.3900000000000006,
+      "created_at": "2026-12-09 11:51:26",
+      "sport": "nba"
     }
   ],
   "jurados_ranking": [
     {
       "jurado": "Daryl Morey",
-      "acertos": 109,
-      "erros": 116,
+      "acertos": 110,
+      "erros": 117,
       "abstencoes": 0,
-      "total_votos": 225,
-      "total_votos_decisivos": 225,
-      "precisao_pct": 48.4
+      "total_votos": 227,
+      "total_votos_decisivos": 227,
+      "precisao_pct": 48.5
     },
     {
       "jurado": "Earl Strom",
-      "acertos": 109,
-      "erros": 116,
+      "acertos": 110,
+      "erros": 117,
       "abstencoes": 0,
-      "total_votos": 225,
-      "total_votos_decisivos": 225,
-      "precisao_pct": 48.4
+      "total_votos": 227,
+      "total_votos_decisivos": 227,
+      "precisao_pct": 48.5
     },
     {
       "jurado": "Bill Walton",
-      "acertos": 109,
-      "erros": 116,
+      "acertos": 110,
+      "erros": 117,
       "abstencoes": 0,
-      "total_votos": 225,
-      "total_votos_decisivos": 225,
-      "precisao_pct": 48.4
+      "total_votos": 227,
+      "total_votos_decisivos": 227,
+      "precisao_pct": 48.5
     },
     {
       "jurado": "Phil Jackson",
-      "acertos": 109,
-      "erros": 116,
+      "acertos": 110,
+      "erros": 117,
       "abstencoes": 0,
-      "total_votos": 225,
-      "total_votos_decisivos": 225,
-      "precisao_pct": 48.4
+      "total_votos": 227,
+      "total_votos_decisivos": 227,
+      "precisao_pct": 48.5
     },
     {
       "jurado": "Gregg Popovich",
-      "acertos": 108,
-      "erros": 116,
+      "acertos": 109,
+      "erros": 117,
       "abstencoes": 1,
-      "total_votos": 225,
-      "total_votos_decisivos": 224,
+      "total_votos": 227,
+      "total_votos_decisivos": 226,
       "precisao_pct": 48.2
     }
   ],
   "risco_var": {
     "n_simulacoes": 3000,
     "n_apostas_futuras": 30,
-    "n_apostas_historico_usado": 375,
-    "banca_atual": 913.82,
-    "banca_pior_caso_95": 805.78,
-    "perda_var_95": 108.04,
-    "banca_mediana_simulada": 895.41,
-    "banca_melhor_caso_95": 982.44,
-    "drawdown_mediano_pct": 6.5,
-    "drawdown_pior_caso_95_pct": 13.5,
+    "n_apostas_historico_usado": 379,
+    "banca_atual": 912.43,
+    "banca_pior_caso_95": 803.74,
+    "perda_var_95": 108.69,
+    "banca_mediana_simulada": 893.01,
+    "banca_melhor_caso_95": 982.64,
+    "drawdown_mediano_pct": 6.6,
+    "drawdown_pior_caso_95_pct": 13.6,
     "prob_perder_metade_banca_pct": 0.0
   },
   "ultima_corrida": {
-    "last_attempt_at": "2026-12-08T10:27:06.707744+00:00",
+    "last_attempt_at": "2026-12-08T11:21:08.526451+00:00",
     "ok": true,
     "error": null
   },
-  "aposta_do_dia_id": 793,
+  "aposta_do_dia_id": null,
   "bets": [
     {
       "id": 796,
@@ -649,9 +661,9 @@
       "edge": 0.054169622853375454,
       "bookmaker": "draftkings",
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "won",
+      "payout": 19.09,
+      "settled_at": "2026-12-09T11:51:26.382969+00:00",
       "created_at": "2026-12-08 11:20:51",
       "final_probability": 0.5780040911613901,
       "confidence": 0.35,
@@ -663,7 +675,7 @@
       "fase": "preliminar",
       "revisado_em": null,
       "sport": "nba",
-      "post_mortem": null
+      "post_mortem": "Ganhou. A decisão tinha margem de valor esperado de +5.4% e confiança de 35% no momento da aposta — resultado consistente com o processo. Importa notar: teria sido igualmente uma boa decisão mesmo que tivesse perdido — o que validava a aposta era a margem, não o resultado."
     },
     {
       "id": 792,
@@ -681,9 +693,9 @@
       "edge": 0.0746176751709432,
       "bookmaker": "fanduel",
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-12-09T11:49:28.508288+00:00",
       "created_at": "2026-12-08 10:23:06",
       "final_probability": 0.5892857142857142,
       "confidence": 0.435848,
@@ -695,7 +707,7 @@
       "fase": "preliminar",
       "revisado_em": null,
       "sport": "nba",
-      "post_mortem": null
+      "post_mortem": "Perdeu. A decisão matemática mantinha, no momento da aposta, uma margem de valor esperado de +7.5% e confiança de 44%. Uma derrota isolada é variância normal do desporto — mesmo apostas com valor genuíno perdem com frequência a curto prazo — e não prova, por si só, que a decisão foi errada. A longo prazo e repetida, este tipo de margem tende a ser lucrativa."
     },
     {
       "id": 793,
@@ -713,9 +725,9 @@
       "edge": 0.07699063231850112,
       "bookmaker": "draftkings",
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "won",
+      "payout": 19.52,
+      "settled_at": "2026-12-09T11:50:07.840158+00:00",
       "created_at": "2026-12-08 10:23:06",
       "final_probability": 0.5892857142857142,
       "confidence": 0.40737999999999996,
@@ -727,7 +739,7 @@
       "fase": "preliminar",
       "revisado_em": null,
       "sport": "nba",
-      "post_mortem": null
+      "post_mortem": "Ganhou. A decisão tinha margem de valor esperado de +7.7% e confiança de 41% no momento da aposta — resultado consistente com o processo. Importa notar: teria sido igualmente uma boa decisão mesmo que tivesse perdido — o que validava a aposta era a margem, não o resultado."
     },
     {
       "id": 794,
@@ -745,9 +757,9 @@
       "edge": 0.05971121104976451,
       "bookmaker": "fanduel",
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-12-09T11:50:47.566547+00:00",
       "created_at": "2026-12-08 10:23:06",
       "final_probability": 0.5789220106343959,
       "confidence": 0.35,
@@ -759,7 +771,7 @@
       "fase": "preliminar",
       "revisado_em": null,
       "sport": "nba",
-      "post_mortem": null
+      "post_mortem": "Perdeu. A decisão matemática mantinha, no momento da aposta, uma margem de valor esperado de +6.0% e confiança de 35%. Uma derrota isolada é variância normal do desporto — mesmo apostas com valor genuíno perdem com frequência a curto prazo — e não prova, por si só, que a decisão foi errada. A longo prazo e repetida, este tipo de margem tende a ser lucrativa."
     },
     {
       "id": 782,
