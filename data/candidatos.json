@@ -1,9 +1,9 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-10T09:06:45.439355+00:00",
+  "generated_at": "2026-12-10T12:07:24.877717+00:00",
   "candidatos": [
     {
-      "id": 6256,
+      "id": 6259,
       "sport": "futebol",
       "date": "2026-12-10",
       "fixture_id": "uefa_-_europa_league_milan_sunderland_2026-12-10_b3",
@@ -23,12 +23,12 @@
       "bookmaker": "draftkings",
       "tribunal_placar": "5-0",
       "aceite": 1,
-      "created_at": "2026-12-10 09:04:27",
+      "created_at": "2026-12-10 12:05:22",
       "status": "pending",
       "payout": null
     },
     {
-      "id": 6257,
+      "id": 6260,
       "sport": "futebol",
       "date": "2026-12-10",
       "fixture_id": "uefa_-_europa_league_milan_sunderland_2026-12-10_b3",
@@ -48,12 +48,12 @@
       "bookmaker": "fanduel",
       "tribunal_placar": "5-0",
       "aceite": 1,
-      "created_at": "2026-12-10 09:04:29",
+      "created_at": "2026-12-10 12:05:24",
       "status": "pending",
       "payout": null
     },
     {
-      "id": 6258,
+      "id": 6261,
       "sport": "futebol",
       "date": "2026-12-10",
       "fixture_id": "uefa_-_europa_league_milan_sunderland_2026-12-10_b3",
@@ -67,13 +67,13 @@
       "model_prob": 0.9354635094816948,
       "final_probability": 0.9420476420656703,
       "confidence": 0.4165737011721051,
-      "market_odds": 1.385,
-      "implied_prob": 0.7220216606498195,
-      "edge": 0.22002598141585072,
+      "market_odds": 1.4,
+      "implied_prob": 0.7142857142857143,
+      "edge": 0.22776192777995596,
       "bookmaker": "draftkings",
       "tribunal_placar": "5-0",
       "aceite": 1,
-      "created_at": "2026-12-10 09:04:30",
+      "created_at": "2026-12-10 12:05:25",
       "status": "pending",
       "payout": null
     }
