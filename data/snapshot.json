@@ -1,6 +1,6 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-10T09:06:39.858465+00:00",
+  "generated_at": "2026-12-10T12:07:16.826311+00:00",
   "bankroll": {
     "current": 1070.15,
     "starting": 1000.0,
@@ -542,7 +542,7 @@
       "sport": "futebol"
     },
     {
-      "id": 326,
+      "id": 327,
       "date": "2026-12-10",
       "balance": 1070.1459854500001,
       "bets_placed": 1,
@@ -550,7 +550,7 @@
       "bets_lost": 0,
       "staked": 10.0,
       "profit": 6.670000000000002,
-      "created_at": "2026-12-10 08:33:01",
+      "created_at": "2026-12-10 12:00:22",
       "sport": "futebol"
     }
   ],
@@ -651,16 +651,16 @@
     "n_apostas_futuras": 30,
     "n_apostas_historico_usado": 184,
     "banca_atual": 1070.15,
-    "banca_pior_caso_95": 1011.9,
-    "perda_var_95": 58.25,
-    "banca_mediana_simulada": 1096.29,
-    "banca_melhor_caso_95": 1176.58,
+    "banca_pior_caso_95": 1014.45,
+    "perda_var_95": 55.7,
+    "banca_mediana_simulada": 1098.25,
+    "banca_melhor_caso_95": 1181.42,
     "drawdown_mediano_pct": 3.7,
-    "drawdown_pior_caso_95_pct": 8.2,
+    "drawdown_pior_caso_95_pct": 8.0,
     "prob_perder_metade_banca_pct": 0.0
   },
   "ultima_corrida": {
-    "last_attempt_at": "2026-12-09T12:05:40.761721+00:00",
+    "last_attempt_at": "2026-12-10T10:53:48.184778+00:00",
     "ok": true,
     "error": null
   },
