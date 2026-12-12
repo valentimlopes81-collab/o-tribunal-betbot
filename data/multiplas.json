@@ -1,7 +1,57 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-11T20:02:15.235501+00:00",
+  "generated_at": "2026-12-12T16:11:20.588515+00:00",
   "multiplas": [
+    {
+      "id": 50,
+      "sport": "futebol",
+      "date": "2026-12-12",
+      "pernas_json": "[{\"fixture_id\": 564785, \"jogo\": \"Real Betis Balompié vs Real Racing Club de Santander\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-12-12T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.385, \"confianca\": 0.36893837999999984, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559597, \"jogo\": \"Angers SCO vs RC Strasbourg Alsace\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-12T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.435, \"confianca\": 0.28427054908153193, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559595, \"jogo\": \"OGC Nice vs Racing Club de Lens\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-12T19:45:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.513, \"confianca\": 0.4100730199999999, \"requer_liquidacao_manual\": false}]",
+      "odd_total": 3.0070496749999998,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-12 16:11:20",
+      "pernas": [
+        {
+          "fixture_id": 564785,
+          "jogo": "Real Betis Balompié vs Real Racing Club de Santander",
+          "league": "La Liga (Espanha)",
+          "kickoff_utc": "2026-12-12T20:00:00Z",
+          "market": "btts",
+          "selection": "yes",
+          "line": null,
+          "odd": 1.385,
+          "confianca": 0.36893837999999984,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 559597,
+          "jogo": "Angers SCO vs RC Strasbourg Alsace",
+          "league": "Ligue 1 (França)",
+          "kickoff_utc": "2026-12-12T19:45:00Z",
+          "market": "draw_no_bet",
+          "selection": "away",
+          "line": null,
+          "odd": 1.435,
+          "confianca": 0.28427054908153193,
+          "requer_liquidacao_manual": false
+        },
+        {
+          "fixture_id": 559595,
+          "jogo": "OGC Nice vs Racing Club de Lens",
+          "league": "Ligue 1 (França)",
+          "kickoff_utc": "2026-12-12T19:45:00Z",
+          "market": "btts",
+          "selection": "yes",
+          "line": null,
+          "odd": 1.513,
+          "confianca": 0.4100730199999999,
+          "requer_liquidacao_manual": false
+        }
+      ]
+    },
     {
       "id": 48,
       "sport": "futebol",
@@ -511,74 +561,12 @@
           "requer_liquidacao_manual": false
         }
       ]
-    },
-    {
-      "id": 30,
-      "sport": "futebol",
-      "date": "2026-11-27",
-      "pernas_json": "[{\"fixture_id\": 565869, \"jogo\": \"SV Werder Bremen vs Borussia Mönchengladbach\", \"league\": \"Bundesliga (Alemanha)\", \"kickoff_utc\": \"2026-11-27T19:30:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.286, \"confianca\": 0.3496908023216489, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 564765, \"jogo\": \"Levante UD vs Real Racing Club de Santander\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-11-27T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.37, \"confianca\": 0.39555972852482313, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 560658, \"jogo\": \"Nottingham Forest FC vs Chelsea FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-11-27T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.667, \"confianca\": 0.4169454399999999, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558515, \"jogo\": \"Venezia FC vs Bologna FC 1909\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-27T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.714, \"confianca\": 0.29465862336485343, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 2.28379,
-      "stake": 10.0,
-      "status": "won",
-      "payout": 22.8379,
-      "settled_at": "2026-11-28 09:45:00",
-      "created_at": "2026-11-27 12:13:57",
-      "pernas": [
-        {
-          "fixture_id": 565869,
-          "jogo": "SV Werder Bremen vs Borussia Mönchengladbach",
-          "league": "Bundesliga (Alemanha)",
-          "kickoff_utc": "2026-11-27T19:30:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.286,
-          "confianca": 0.3496908023216489,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 564765,
-          "jogo": "Levante UD vs Real Racing Club de Santander",
-          "league": "La Liga (Espanha)",
-          "kickoff_utc": "2026-11-27T20:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.37,
-          "confianca": 0.39555972852482313,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 560658,
-          "jogo": "Nottingham Forest FC vs Chelsea FC",
-          "league": "Premier League (Inglaterra)",
-          "kickoff_utc": "2026-11-27T20:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.667,
-          "confianca": 0.4169454399999999,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 558515,
-          "jogo": "Venezia FC vs Bologna FC 1909",
-          "league": "Serie A (Itália)",
-          "kickoff_utc": "2026-11-27T19:45:00Z",
-          "market": "draw_no_bet",
-          "selection": "away",
-          "line": null,
-          "odd": 1.714,
-          "confianca": 0.29465862336485343,
-          "requer_liquidacao_manual": false
-        }
-      ]
     }
   ],
   "resumo": {
     "total": 10,
-    "liquidadas": 10,
-    "ganhas": 4,
-    "win_rate_pct": 40.0
+    "liquidadas": 9,
+    "ganhas": 3,
+    "win_rate_pct": 33.33
   }
 }
