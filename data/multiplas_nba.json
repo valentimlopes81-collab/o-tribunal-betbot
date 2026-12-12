@@ -1,7 +1,57 @@
 {
   "sport": "nba",
-  "generated_at": "2026-12-11T20:12:32.602954+00:00",
+  "generated_at": "2026-12-12T16:09:02.406205+00:00",
   "multiplas": [
+    {
+      "id": 49,
+      "sport": "nba",
+      "date": "2026-12-12",
+      "pernas_json": "[{\"fixture_id\": 21718251, \"jogo\": \"Washington Wizards vs Charlotte Hornets\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-13T00:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Naz Reid_under\", \"jogador\": \"Naz Reid\", \"line\": 2.5, \"odd\": 1.746, \"confianca\": 0.35}, {\"fixture_id\": 21718253, \"jogo\": \"Cleveland Cavaliers vs Golden State Warriors\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-13T01:00:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Jarrett Allen_over\", \"jogador\": \"Jarrett Allen\", \"line\": 1.5, \"odd\": 1.769, \"confianca\": 0.35}, {\"fixture_id\": 21718254, \"jogo\": \"Miami Heat vs New York Knicks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-12-13T01:30:00.000Z\", \"market\": \"1x2\", \"selection\": \"home\", \"jogador\": null, \"line\": null, \"odd\": 1.769, \"confianca\": 0.37929903157894745}]",
+      "odd_total": 5.463864306,
+      "stake": 10.0,
+      "status": "pending",
+      "payout": null,
+      "settled_at": null,
+      "created_at": "2026-12-12 16:09:02",
+      "pernas": [
+        {
+          "fixture_id": 21718251,
+          "jogo": "Washington Wizards vs Charlotte Hornets",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-13T00:00:00.000Z",
+          "market": "player_assists",
+          "selection": "Naz Reid_under",
+          "jogador": "Naz Reid",
+          "line": 2.5,
+          "odd": 1.746,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718253,
+          "jogo": "Cleveland Cavaliers vs Golden State Warriors",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-13T01:00:00.000Z",
+          "market": "player_assists",
+          "selection": "Jarrett Allen_over",
+          "jogador": "Jarrett Allen",
+          "line": 1.5,
+          "odd": 1.769,
+          "confianca": 0.35
+        },
+        {
+          "fixture_id": 21718254,
+          "jogo": "Miami Heat vs New York Knicks",
+          "league": "NBA",
+          "kickoff_utc": "2026-12-13T01:30:00.000Z",
+          "market": "1x2",
+          "selection": "home",
+          "jogador": null,
+          "line": null,
+          "odd": 1.769,
+          "confianca": 0.37929903157894745
+        }
+      ]
+    },
     {
       "id": 46,
       "sport": "nba",
@@ -401,62 +451,12 @@
           "confianca": 0.35
         }
       ]
-    },
-    {
-      "id": 31,
-      "sport": "nba",
-      "date": "2026-11-27",
-      "pernas_json": "[{\"fixture_id\": 21718200, \"jogo\": \"San Antonio Spurs vs Los Angeles Lakers\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-28T02:30:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Devin Vassell_over\", \"jogador\": \"Devin Vassell\", \"line\": 3.5, \"odd\": 1.741, \"confianca\": 0.35}, {\"fixture_id\": 21718196, \"jogo\": \"Toronto Raptors vs Brooklyn Nets\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-28T00:30:00.000Z\", \"market\": \"player_rebounds\", \"selection\": \"Ja'Kobe Walter_under\", \"jogador\": \"Ja'Kobe Walter\", \"line\": 4.5, \"odd\": 1.769, \"confianca\": 0.35}, {\"fixture_id\": 21718194, \"jogo\": \"Detroit Pistons vs Milwaukee Bucks\", \"league\": \"NBA\", \"kickoff_utc\": \"2026-11-28T00:30:00.000Z\", \"market\": \"player_assists\", \"selection\": \"Jaime Jaquez Jr._over\", \"jogador\": \"Jaime Jaquez Jr.\", \"line\": 2.5, \"odd\": 1.769, \"confianca\": 0.35}]",
-      "odd_total": 5.448217501,
-      "stake": 10.0,
-      "status": "won",
-      "payout": 54.482175010000006,
-      "settled_at": "2026-11-28 12:40:47",
-      "created_at": "2026-11-27 15:18:56",
-      "pernas": [
-        {
-          "fixture_id": 21718200,
-          "jogo": "San Antonio Spurs vs Los Angeles Lakers",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-28T02:30:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Devin Vassell_over",
-          "jogador": "Devin Vassell",
-          "line": 3.5,
-          "odd": 1.741,
-          "confianca": 0.35
-        },
-        {
-          "fixture_id": 21718196,
-          "jogo": "Toronto Raptors vs Brooklyn Nets",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-28T00:30:00.000Z",
-          "market": "player_rebounds",
-          "selection": "Ja'Kobe Walter_under",
-          "jogador": "Ja'Kobe Walter",
-          "line": 4.5,
-          "odd": 1.769,
-          "confianca": 0.35
-        },
-        {
-          "fixture_id": 21718194,
-          "jogo": "Detroit Pistons vs Milwaukee Bucks",
-          "league": "NBA",
-          "kickoff_utc": "2026-11-28T00:30:00.000Z",
-          "market": "player_assists",
-          "selection": "Jaime Jaquez Jr._over",
-          "jogador": "Jaime Jaquez Jr.",
-          "line": 2.5,
-          "odd": 1.769,
-          "confianca": 0.35
-        }
-      ]
     }
   ],
   "resumo": {
     "total": 9,
-    "liquidadas": 9,
-    "ganhas": 3,
-    "win_rate_pct": 33.33
+    "liquidadas": 8,
+    "ganhas": 2,
+    "win_rate_pct": 25.0
   }
 }
