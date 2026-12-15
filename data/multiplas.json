@@ -1,6 +1,6 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-12T16:11:20.588515+00:00",
+  "generated_at": "2026-12-15T18:00:37.497675+00:00",
   "multiplas": [
     {
       "id": 50,
@@ -9,9 +9,9 @@
       "pernas_json": "[{\"fixture_id\": 564785, \"jogo\": \"Real Betis Balompié vs Real Racing Club de Santander\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-12-12T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.385, \"confianca\": 0.36893837999999984, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559597, \"jogo\": \"Angers SCO vs RC Strasbourg Alsace\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-12T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.435, \"confianca\": 0.28427054908153193, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559595, \"jogo\": \"OGC Nice vs Racing Club de Lens\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-12T19:45:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.513, \"confianca\": 0.4100730199999999, \"requer_liquidacao_manual\": false}]",
       "odd_total": 3.0070496749999998,
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-12-15 18:00:37",
       "created_at": "2026-12-12 16:11:20",
       "pernas": [
         {
@@ -387,186 +387,12 @@
           "requer_liquidacao_manual": false
         }
       ]
-    },
-    {
-      "id": 36,
-      "sport": "futebol",
-      "date": "2026-11-30",
-      "pernas_json": "[{\"fixture_id\": 558510, \"jogo\": \"Cagliari Calcio vs AC Milan\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-30T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.333, \"confianca\": 0.26125107195130726, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558516, \"jogo\": \"US Lecce vs Atalanta BC\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-30T17:30:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.426, \"confianca\": 0.3412547629662538, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 564763, \"jogo\": \"RCD Espanyol de Barcelona vs Getafe CF\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-11-30T20:00:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 2.5, \"odd\": 1.625, \"confianca\": 0.43055519999999986, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 3.08889425,
-      "stake": 10.0,
-      "status": "won",
-      "payout": 30.8889425,
-      "settled_at": "2026-12-01 12:29:16",
-      "created_at": "2026-11-30 11:36:11",
-      "pernas": [
-        {
-          "fixture_id": 558510,
-          "jogo": "Cagliari Calcio vs AC Milan",
-          "league": "Serie A (Itália)",
-          "kickoff_utc": "2026-11-30T19:45:00Z",
-          "market": "draw_no_bet",
-          "selection": "away",
-          "line": null,
-          "odd": 1.333,
-          "confianca": 0.26125107195130726,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 558516,
-          "jogo": "US Lecce vs Atalanta BC",
-          "league": "Serie A (Itália)",
-          "kickoff_utc": "2026-11-30T17:30:00Z",
-          "market": "draw_no_bet",
-          "selection": "away",
-          "line": null,
-          "odd": 1.426,
-          "confianca": 0.3412547629662538,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 564763,
-          "jogo": "RCD Espanyol de Barcelona vs Getafe CF",
-          "league": "La Liga (Espanha)",
-          "kickoff_utc": "2026-11-30T20:00:00Z",
-          "market": "over_under",
-          "selection": "under",
-          "line": 2.5,
-          "odd": 1.625,
-          "confianca": 0.43055519999999986,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 34,
-      "sport": "futebol",
-      "date": "2026-11-29",
-      "pernas_json": "[{\"fixture_id\": 560659, \"jogo\": \"Brighton & Hove Albion FC vs Newcastle United FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-11-29T14:05:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.2, \"confianca\": 0.3425213106371935, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 567363, \"jogo\": \"Gil Vicente FC vs GD Estoril Praia\", \"league\": \"Primeira Liga (Portugal)\", \"kickoff_utc\": \"2026-11-29T18:00:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.294, \"confianca\": 0.3212695523163683, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 565871, \"jogo\": \"TSG 1899 Hoffenheim vs FC Augsburg\", \"league\": \"Bundesliga (Alemanha)\", \"kickoff_utc\": \"2026-11-29T16:30:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.313, \"confianca\": 0.3423986559999999, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558509, \"jogo\": \"US Sassuolo Calcio vs SSC Napoli\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-11-29T14:00:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.351, \"confianca\": 0.30113032232979736, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 2.7544544664,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-11-30 11:36:11",
-      "created_at": "2026-11-29 09:33:12",
-      "pernas": [
-        {
-          "fixture_id": 560659,
-          "jogo": "Brighton & Hove Albion FC vs Newcastle United FC",
-          "league": "Premier League (Inglaterra)",
-          "kickoff_utc": "2026-11-29T14:05:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.2,
-          "confianca": 0.3425213106371935,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 567363,
-          "jogo": "Gil Vicente FC vs GD Estoril Praia",
-          "league": "Primeira Liga (Portugal)",
-          "kickoff_utc": "2026-11-29T18:00:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.294,
-          "confianca": 0.3212695523163683,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 565871,
-          "jogo": "TSG 1899 Hoffenheim vs FC Augsburg",
-          "league": "Bundesliga (Alemanha)",
-          "kickoff_utc": "2026-11-29T16:30:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.313,
-          "confianca": 0.3423986559999999,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 558509,
-          "jogo": "US Sassuolo Calcio vs SSC Napoli",
-          "league": "Serie A (Itália)",
-          "kickoff_utc": "2026-11-29T14:00:00Z",
-          "market": "draw_no_bet",
-          "selection": "away",
-          "line": null,
-          "odd": 1.351,
-          "confianca": 0.30113032232979736,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 32,
-      "sport": "futebol",
-      "date": "2026-11-28",
-      "pernas_json": "[{\"fixture_id\": 559612, \"jogo\": \"Angers SCO vs Racing Club de Lens\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-11-28T16:15:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.286, \"confianca\": 0.33260300750846955, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 567362, \"jogo\": \"FC Arouca vs Rio Ave FC\", \"league\": \"Primeira Liga (Portugal)\", \"kickoff_utc\": \"2026-11-28T15:30:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.313, \"confianca\": 0.32803823978665075, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558819, \"jogo\": \"SC Cambuur-Leeuwarden vs Sparta Rotterdam\", \"league\": \"Eredivisie (Países Baixos)\", \"kickoff_utc\": \"2026-11-28T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.339, \"confianca\": 0.3309929519999999, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559620, \"jogo\": \"OGC Nice vs ES Troyes AC\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-11-28T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.345, \"confianca\": 0.2362704233491918, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 2.31602813,
-      "stake": 10.0,
-      "status": "won",
-      "payout": 23.160281299999998,
-      "settled_at": "2026-11-29 09:33:12",
-      "created_at": "2026-11-28 09:45:00",
-      "pernas": [
-        {
-          "fixture_id": 559612,
-          "jogo": "Angers SCO vs Racing Club de Lens",
-          "league": "Ligue 1 (França)",
-          "kickoff_utc": "2026-11-28T16:15:00Z",
-          "market": "draw_no_bet",
-          "selection": "away",
-          "line": null,
-          "odd": 1.286,
-          "confianca": 0.33260300750846955,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 567362,
-          "jogo": "FC Arouca vs Rio Ave FC",
-          "league": "Primeira Liga (Portugal)",
-          "kickoff_utc": "2026-11-28T15:30:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.313,
-          "confianca": 0.32803823978665075,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 558819,
-          "jogo": "SC Cambuur-Leeuwarden vs Sparta Rotterdam",
-          "league": "Eredivisie (Países Baixos)",
-          "kickoff_utc": "2026-11-28T20:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.339,
-          "confianca": 0.3309929519999999,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 559620,
-          "jogo": "OGC Nice vs ES Troyes AC",
-          "league": "Ligue 1 (França)",
-          "kickoff_utc": "2026-11-28T19:45:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.345,
-          "confianca": 0.2362704233491918,
-          "requer_liquidacao_manual": false
-        }
-      ]
     }
   ],
   "resumo": {
-    "total": 10,
-    "liquidadas": 9,
-    "ganhas": 3,
-    "win_rate_pct": 33.33
+    "total": 7,
+    "liquidadas": 7,
+    "ganhas": 1,
+    "win_rate_pct": 14.29
   }
 }
