@@ -1,16 +1,16 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-18T12:09:02.637447+00:00",
+  "generated_at": "2026-12-31T03:46:38.606995+00:00",
   "bankroll": {
-    "current": 1065.44,
+    "current": 1070.84,
     "starting": 1000.0,
-    "profit": 65.44,
-    "roi_pct": 3.3,
-    "win_rate_pct": 58.59,
-    "settled_count": 198,
-    "won_count": 116,
-    "lost_count": 82,
-    "pending_count": 5
+    "profit": 70.84,
+    "roi_pct": 3.52,
+    "win_rate_pct": 58.71,
+    "settled_count": 201,
+    "won_count": 118,
+    "lost_count": 83,
+    "pending_count": 2
   },
   "bankroll_history": [
     {
@@ -600,53 +600,65 @@
       "profit": 0.0,
       "created_at": "2026-12-18 12:00:51",
       "sport": "futebol"
+    },
+    {
+      "id": 339,
+      "date": "2026-12-31",
+      "balance": 1070.8374514500001,
+      "bets_placed": 3,
+      "bets_won": 2,
+      "bets_lost": 1,
+      "staked": 30.0,
+      "profit": 5.399999999999999,
+      "created_at": "2026-12-31 03:42:40",
+      "sport": "futebol"
     }
   ],
   "jurados_ranking": [
     {
       "jurado": "Marquês de Pombal",
-      "acertos": 116,
-      "erros": 79,
+      "acertos": 118,
+      "erros": 80,
       "abstencoes": 0,
-      "total_votos": 195,
-      "total_votos_decisivos": 195,
-      "precisao_pct": 59.5
+      "total_votos": 198,
+      "total_votos_decisivos": 198,
+      "precisao_pct": 59.6
     },
     {
       "jurado": "Luís Godinho",
-      "acertos": 116,
-      "erros": 79,
+      "acertos": 118,
+      "erros": 80,
       "abstencoes": 0,
-      "total_votos": 195,
-      "total_votos_decisivos": 195,
-      "precisao_pct": 59.5
+      "total_votos": 198,
+      "total_votos_decisivos": 198,
+      "precisao_pct": 59.6
     },
     {
       "jurado": "D. Afonso Henriques",
-      "acertos": 116,
-      "erros": 79,
+      "acertos": 118,
+      "erros": 80,
       "abstencoes": 0,
-      "total_votos": 195,
-      "total_votos_decisivos": 195,
-      "precisao_pct": 59.5
+      "total_votos": 198,
+      "total_votos_decisivos": 198,
+      "precisao_pct": 59.6
     },
     {
       "jurado": "Padre António Vieira",
-      "acertos": 116,
-      "erros": 79,
+      "acertos": 118,
+      "erros": 80,
       "abstencoes": 0,
-      "total_votos": 195,
-      "total_votos_decisivos": 195,
-      "precisao_pct": 59.5
+      "total_votos": 198,
+      "total_votos_decisivos": 198,
+      "precisao_pct": 59.6
     },
     {
       "jurado": "Inquisidor",
-      "acertos": 113,
+      "acertos": 115,
       "erros": 79,
-      "abstencoes": 3,
-      "total_votos": 195,
-      "total_votos_decisivos": 192,
-      "precisao_pct": 58.9
+      "abstencoes": 4,
+      "total_votos": 198,
+      "total_votos_decisivos": 194,
+      "precisao_pct": 59.3
     },
     {
       "jurado": "Jurado 1",
@@ -697,22 +709,22 @@
   "risco_var": {
     "n_simulacoes": 3000,
     "n_apostas_futuras": 30,
-    "n_apostas_historico_usado": 198,
-    "banca_atual": 1065.44,
-    "banca_pior_caso_95": 1003.38,
-    "perda_var_95": 62.06,
-    "banca_mediana_simulada": 1085.9,
-    "banca_melhor_caso_95": 1164.8,
+    "n_apostas_historico_usado": 201,
+    "banca_atual": 1070.84,
+    "banca_pior_caso_95": 1005.58,
+    "perda_var_95": 65.26,
+    "banca_mediana_simulada": 1091.61,
+    "banca_melhor_caso_95": 1172.69,
     "drawdown_mediano_pct": 3.9,
     "drawdown_pior_caso_95_pct": 8.4,
     "prob_perder_metade_banca_pct": 0.0
   },
   "ultima_corrida": {
-    "last_attempt_at": "2026-12-15T18:00:40.547253+00:00",
+    "last_attempt_at": "2026-12-18T12:09:45.351733+00:00",
     "ok": true,
     "error": null
   },
-  "aposta_do_dia_id": 835,
+  "aposta_do_dia_id": null,
   "bets": [
     {
       "id": 834,
@@ -730,9 +742,9 @@
       "edge": 0.1562683455862629,
       "bookmaker": "draftkings",
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "won",
+      "payout": 19.52,
+      "settled_at": "2026-12-31T03:42:28.011845+00:00",
       "created_at": "2026-12-18 12:09:02",
       "final_probability": 0.668563427553476,
       "confidence": 0.40702639999999995,
@@ -744,7 +756,7 @@
       "fase": "preliminar",
       "revisado_em": null,
       "sport": "futebol",
-      "post_mortem": null
+      "post_mortem": "Ganhou. A decisão tinha margem de valor esperado de +15.6% e confiança de 41% no momento da aposta — resultado consistente com o processo. Importa notar: teria sido igualmente uma boa decisão mesmo que tivesse perdido — o que validava a aposta era a margem, não o resultado."
     },
     {
       "id": 835,
@@ -762,9 +774,9 @@
       "edge": 0.1212978469142636,
       "bookmaker": "draftkings",
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "won",
+      "payout": 15.88,
+      "settled_at": "2026-12-31T03:42:35.881093+00:00",
       "created_at": "2026-12-18 12:09:02",
       "final_probability": 0.7510207688286212,
       "confidence": 0.4149605548968157,
@@ -776,7 +788,7 @@
       "fase": "preliminar",
       "revisado_em": null,
       "sport": "futebol",
-      "post_mortem": null
+      "post_mortem": "Ganhou. A decisão tinha margem de valor esperado de +12.1% e confiança de 41% no momento da aposta — resultado consistente com o processo. Importa notar: teria sido igualmente uma boa decisão mesmo que tivesse perdido — o que validava a aposta era a margem, não o resultado."
     },
     {
       "id": 836,
@@ -794,9 +806,9 @@
       "edge": 0.05200024248842905,
       "bookmaker": "fanduel",
       "stake": 10.0,
-      "status": "pending",
-      "payout": null,
-      "settled_at": null,
+      "status": "lost",
+      "payout": 0.0,
+      "settled_at": "2026-12-31T03:42:37.532383+00:00",
       "created_at": "2026-12-18 12:09:02",
       "final_probability": 0.65188026648363,
       "confidence": 0.40314823999999994,
@@ -808,7 +820,7 @@
       "fase": "preliminar",
       "revisado_em": null,
       "sport": "futebol",
-      "post_mortem": null
+      "post_mortem": "Perdeu. A decisão matemática mantinha, no momento da aposta, uma margem de valor esperado de +5.2% e confiança de 40%. Uma derrota isolada é variância normal do desporto — mesmo apostas com valor genuíno perdem com frequência a curto prazo — e não prova, por si só, que a decisão foi errada. A longo prazo e repetida, este tipo de margem tende a ser lucrativa."
     },
     {
       "id": 818,
