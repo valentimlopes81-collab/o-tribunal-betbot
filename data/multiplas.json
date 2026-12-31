@@ -1,398 +1,62 @@
 {
   "sport": "futebol",
-  "generated_at": "2026-12-15T18:00:37.497675+00:00",
+  "generated_at": "2026-12-31T03:47:09.751371+00:00",
   "multiplas": [
     {
-      "id": 50,
+      "id": 51,
       "sport": "futebol",
-      "date": "2026-12-12",
-      "pernas_json": "[{\"fixture_id\": 564785, \"jogo\": \"Real Betis Balompié vs Real Racing Club de Santander\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-12-12T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.385, \"confianca\": 0.36893837999999984, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559597, \"jogo\": \"Angers SCO vs RC Strasbourg Alsace\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-12T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.435, \"confianca\": 0.28427054908153193, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559595, \"jogo\": \"OGC Nice vs Racing Club de Lens\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-12T19:45:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.513, \"confianca\": 0.4100730199999999, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 3.0070496749999998,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-12-15 18:00:37",
-      "created_at": "2026-12-12 16:11:20",
-      "pernas": [
-        {
-          "fixture_id": 564785,
-          "jogo": "Real Betis Balompié vs Real Racing Club de Santander",
-          "league": "La Liga (Espanha)",
-          "kickoff_utc": "2026-12-12T20:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.385,
-          "confianca": 0.36893837999999984,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 559597,
-          "jogo": "Angers SCO vs RC Strasbourg Alsace",
-          "league": "Ligue 1 (França)",
-          "kickoff_utc": "2026-12-12T19:45:00Z",
-          "market": "draw_no_bet",
-          "selection": "away",
-          "line": null,
-          "odd": 1.435,
-          "confianca": 0.28427054908153193,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 559595,
-          "jogo": "OGC Nice vs Racing Club de Lens",
-          "league": "Ligue 1 (França)",
-          "kickoff_utc": "2026-12-12T19:45:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.513,
-          "confianca": 0.4100730199999999,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 48,
-      "sport": "futebol",
-      "date": "2026-12-09",
-      "pernas_json": "[{\"fixture_id\": 575290, \"jogo\": \"PSV vs Club Atlético de Madrid\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-09T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.435, \"confianca\": 0.4305315926773455, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 575295, \"jogo\": \"Liverpool FC vs FC Porto\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-09T20:00:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 3.5, \"odd\": 1.61, \"confianca\": 0.29681760591133, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 575286, \"jogo\": \"Borussia Dortmund vs FC Internazionale Milano\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-09T20:00:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 3.5, \"odd\": 1.676, \"confianca\": 0.27239618181818176, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 3.8721466,
+      "date": "2026-12-18",
+      "pernas_json": "[{\"fixture_id\": 565894, \"jogo\": \"FC Bayern München vs SV Werder Bremen\", \"league\": \"Bundesliga (Alemanha)\", \"kickoff_utc\": \"2026-12-18T19:30:00Z\", \"market\": \"1x2\", \"selection\": \"home\", \"line\": null, \"odd\": 1.323, \"confianca\": 0.4093658298933421, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558482, \"jogo\": \"Frosinone Calcio vs SS Lazio\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-12-18T17:30:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.345, \"confianca\": 0.4070264, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558486, \"jogo\": \"US Lecce vs FC Internazionale Milano\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-12-18T19:45:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.833, \"confianca\": 0.23341999999999996, \"requer_liquidacao_manual\": false}]",
+      "odd_total": 3.2617043549999996,
       "stake": 10.0,
       "status": "won",
-      "payout": 38.721466,
-      "settled_at": "2026-12-10 12:07:38",
-      "created_at": "2026-12-09 11:57:40",
+      "payout": 32.61704355,
+      "settled_at": "2026-12-31 03:47:09",
+      "created_at": "2026-12-18 12:09:26",
       "pernas": [
         {
-          "fixture_id": 575290,
-          "jogo": "PSV vs Club Atlético de Madrid",
-          "league": "UEFA Champions League",
-          "kickoff_utc": "2026-12-09T20:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.435,
-          "confianca": 0.4305315926773455,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 575295,
-          "jogo": "Liverpool FC vs FC Porto",
-          "league": "UEFA Champions League",
-          "kickoff_utc": "2026-12-09T20:00:00Z",
-          "market": "over_under",
-          "selection": "under",
-          "line": 3.5,
-          "odd": 1.61,
-          "confianca": 0.29681760591133,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 575286,
-          "jogo": "Borussia Dortmund vs FC Internazionale Milano",
-          "league": "UEFA Champions League",
-          "kickoff_utc": "2026-12-09T20:00:00Z",
-          "market": "over_under",
-          "selection": "under",
-          "line": 3.5,
-          "odd": 1.676,
-          "confianca": 0.27239618181818176,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 47,
-      "sport": "futebol",
-      "date": "2026-12-08",
-      "pernas_json": "[{\"fixture_id\": 575420, \"jogo\": \"Manchester United FC vs RB Leipzig\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-08T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.294, \"confianca\": 0.29790960591133003, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 575419, \"jogo\": \"AS Roma vs Sporting Clube de Portugal\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-08T20:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.5, \"confianca\": 0.40788356621078037, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 575416, \"jogo\": \"Aston Villa FC vs Paris Saint-Germain FC\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-08T20:00:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.538, \"confianca\": 0.42975600547651316, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 575415, \"jogo\": \"FC Barcelona vs Manchester City FC\", \"league\": \"UEFA Champions League\", \"kickoff_utc\": \"2026-12-08T20:00:00Z\", \"market\": \"1x2\", \"selection\": \"home\", \"line\": null, \"odd\": 2.0, \"confianca\": 0.41325165365322647, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 5.970516,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-12-09 11:57:40",
-      "created_at": "2026-12-08 10:13:33",
-      "pernas": [
-        {
-          "fixture_id": 575420,
-          "jogo": "Manchester United FC vs RB Leipzig",
-          "league": "UEFA Champions League",
-          "kickoff_utc": "2026-12-08T20:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.294,
-          "confianca": 0.29790960591133003,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 575419,
-          "jogo": "AS Roma vs Sporting Clube de Portugal",
-          "league": "UEFA Champions League",
-          "kickoff_utc": "2026-12-08T20:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.5,
-          "confianca": 0.40788356621078037,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 575416,
-          "jogo": "Aston Villa FC vs Paris Saint-Germain FC",
-          "league": "UEFA Champions League",
-          "kickoff_utc": "2026-12-08T20:00:00Z",
-          "market": "draw_no_bet",
-          "selection": "away",
-          "line": null,
-          "odd": 1.538,
-          "confianca": 0.42975600547651316,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 575415,
-          "jogo": "FC Barcelona vs Manchester City FC",
-          "league": "UEFA Champions League",
-          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "fixture_id": 565894,
+          "jogo": "FC Bayern München vs SV Werder Bremen",
+          "league": "Bundesliga (Alemanha)",
+          "kickoff_utc": "2026-12-18T19:30:00Z",
           "market": "1x2",
           "selection": "home",
           "line": null,
-          "odd": 2.0,
-          "confianca": 0.41325165365322647,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 45,
-      "sport": "futebol",
-      "date": "2026-12-07",
-      "pernas_json": "[{\"fixture_id\": 564769, \"jogo\": \"Sevilla FC vs Málaga CF\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-12-07T20:00:00Z\", \"market\": \"1x2\", \"selection\": \"home\", \"line\": null, \"odd\": 1.455, \"confianca\": 0.42522565108227733, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558503, \"jogo\": \"ACF Fiorentina vs Cagliari Calcio\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-12-07T19:45:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 2.5, \"odd\": 2.06, \"confianca\": 0.33801766799999994, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 567367, \"jogo\": \"FC Alverca vs Moreirense FC\", \"league\": \"Primeira Liga (Portugal)\", \"kickoff_utc\": \"2026-12-07T20:15:00Z\", \"market\": \"over_under\", \"selection\": \"over\", \"line\": 2.5, \"odd\": 2.2, \"confianca\": 0.3302154239999999, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 6.594060000000001,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-12-08 10:13:32",
-      "created_at": "2026-12-07 12:05:46",
-      "pernas": [
-        {
-          "fixture_id": 564769,
-          "jogo": "Sevilla FC vs Málaga CF",
-          "league": "La Liga (Espanha)",
-          "kickoff_utc": "2026-12-07T20:00:00Z",
-          "market": "1x2",
-          "selection": "home",
-          "line": null,
-          "odd": 1.455,
-          "confianca": 0.42522565108227733,
+          "odd": 1.323,
+          "confianca": 0.4093658298933421,
           "requer_liquidacao_manual": false
         },
         {
-          "fixture_id": 558503,
-          "jogo": "ACF Fiorentina vs Cagliari Calcio",
+          "fixture_id": 558482,
+          "jogo": "Frosinone Calcio vs SS Lazio",
           "league": "Serie A (Itália)",
-          "kickoff_utc": "2026-12-07T19:45:00Z",
-          "market": "over_under",
-          "selection": "under",
-          "line": 2.5,
-          "odd": 2.06,
-          "confianca": 0.33801766799999994,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 567367,
-          "jogo": "FC Alverca vs Moreirense FC",
-          "league": "Primeira Liga (Portugal)",
-          "kickoff_utc": "2026-12-07T20:15:00Z",
-          "market": "over_under",
-          "selection": "over",
-          "line": 2.5,
-          "odd": 2.2,
-          "confianca": 0.3302154239999999,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 43,
-      "sport": "futebol",
-      "date": "2026-12-05",
-      "pernas_json": "[{\"fixture_id\": 558816, \"jogo\": \"Willem II Tilburg vs Feyenoord Rotterdam\", \"league\": \"Eredivisie (Países Baixos)\", \"kickoff_utc\": \"2026-12-05T15:30:00Z\", \"market\": \"1x2\", \"selection\": \"away\", \"line\": null, \"odd\": 1.211, \"confianca\": 0.3861209557854924, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 560679, \"jogo\": \"Aston Villa FC vs Crystal Palace FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-12-05T15:00:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.25, \"confianca\": 0.308672405875795, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559605, \"jogo\": \"Racing Club de Lens vs Le Havre AC\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-05T19:45:00Z\", \"market\": \"1x2\", \"selection\": \"home\", \"line\": null, \"odd\": 1.339, \"confianca\": 0.31532776189984274, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558501, \"jogo\": \"Frosinone Calcio vs FC Internazionale Milano\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-12-05T17:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.357, \"confianca\": 0.23115361199999998, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 2.75051856625,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-12-06 21:23:57",
-      "created_at": "2026-12-05 14:08:25",
-      "pernas": [
-        {
-          "fixture_id": 558816,
-          "jogo": "Willem II Tilburg vs Feyenoord Rotterdam",
-          "league": "Eredivisie (Países Baixos)",
-          "kickoff_utc": "2026-12-05T15:30:00Z",
-          "market": "1x2",
-          "selection": "away",
-          "line": null,
-          "odd": 1.211,
-          "confianca": 0.3861209557854924,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 560679,
-          "jogo": "Aston Villa FC vs Crystal Palace FC",
-          "league": "Premier League (Inglaterra)",
-          "kickoff_utc": "2026-12-05T15:00:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.25,
-          "confianca": 0.308672405875795,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 559605,
-          "jogo": "Racing Club de Lens vs Le Havre AC",
-          "league": "Ligue 1 (França)",
-          "kickoff_utc": "2026-12-05T19:45:00Z",
-          "market": "1x2",
-          "selection": "home",
-          "line": null,
-          "odd": 1.339,
-          "confianca": 0.31532776189984274,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 558501,
-          "jogo": "Frosinone Calcio vs FC Internazionale Milano",
-          "league": "Serie A (Itália)",
-          "kickoff_utc": "2026-12-05T17:00:00Z",
+          "kickoff_utc": "2026-12-18T17:30:00Z",
           "market": "btts",
           "selection": "yes",
           "line": null,
-          "odd": 1.357,
-          "confianca": 0.23115361199999998,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 42,
-      "sport": "futebol",
-      "date": "2026-12-04",
-      "pernas_json": "[{\"fixture_id\": 558502, \"jogo\": \"Bologna FC 1909 vs AS Roma\", \"league\": \"Serie A (Itália)\", \"kickoff_utc\": \"2026-12-04T19:45:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"away\", \"line\": null, \"odd\": 1.333, \"confianca\": 0.4043079947739432, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 558812, \"jogo\": \"Telstar 1963 vs FC Groningen\", \"league\": \"Eredivisie (Países Baixos)\", \"kickoff_utc\": \"2026-12-04T19:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.444, \"confianca\": 0.3450521359999999, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 559609, \"jogo\": \"Toulouse FC vs Paris Saint-Germain FC\", \"league\": \"Ligue 1 (França)\", \"kickoff_utc\": \"2026-12-04T19:45:00Z\", \"market\": \"over_under\", \"selection\": \"under\", \"line\": 3.5, \"odd\": 1.833, \"confianca\": 0.3858885832965317, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 3.5282537159999996,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-12-05 14:08:25",
-      "created_at": "2026-12-04 10:44:53",
-      "pernas": [
-        {
-          "fixture_id": 558502,
-          "jogo": "Bologna FC 1909 vs AS Roma",
-          "league": "Serie A (Itália)",
-          "kickoff_utc": "2026-12-04T19:45:00Z",
-          "market": "draw_no_bet",
-          "selection": "away",
-          "line": null,
-          "odd": 1.333,
-          "confianca": 0.4043079947739432,
+          "odd": 1.345,
+          "confianca": 0.4070264,
           "requer_liquidacao_manual": false
         },
         {
-          "fixture_id": 558812,
-          "jogo": "Telstar 1963 vs FC Groningen",
-          "league": "Eredivisie (Países Baixos)",
-          "kickoff_utc": "2026-12-04T19:00:00Z",
+          "fixture_id": 558486,
+          "jogo": "US Lecce vs FC Internazionale Milano",
+          "league": "Serie A (Itália)",
+          "kickoff_utc": "2026-12-18T19:45:00Z",
           "market": "btts",
           "selection": "yes",
           "line": null,
-          "odd": 1.444,
-          "confianca": 0.3450521359999999,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 559609,
-          "jogo": "Toulouse FC vs Paris Saint-Germain FC",
-          "league": "Ligue 1 (França)",
-          "kickoff_utc": "2026-12-04T19:45:00Z",
-          "market": "over_under",
-          "selection": "under",
-          "line": 3.5,
           "odd": 1.833,
-          "confianca": 0.3858885832965317,
-          "requer_liquidacao_manual": false
-        }
-      ]
-    },
-    {
-      "id": 39,
-      "sport": "futebol",
-      "date": "2026-12-02",
-      "pernas_json": "[{\"fixture_id\": 560665, \"jogo\": \"Chelsea FC vs Crystal Palace FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-12-02T19:30:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.27, \"confianca\": 0.391556877579433, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 560663, \"jogo\": \"Liverpool FC vs Sunderland AFC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-12-02T19:30:00Z\", \"market\": \"1x2\", \"selection\": \"home\", \"line\": null, \"odd\": 1.303, \"confianca\": 0.40967053444650603, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 564855, \"jogo\": \"Real Sociedad de Fútbol vs Real Madrid CF\", \"league\": \"La Liga (Espanha)\", \"kickoff_utc\": \"2026-12-02T18:00:00Z\", \"market\": \"btts\", \"selection\": \"yes\", \"line\": null, \"odd\": 1.465, \"confianca\": 0.33608969893422175, \"requer_liquidacao_manual\": false}, {\"fixture_id\": 560670, \"jogo\": \"Newcastle United FC vs Manchester United FC\", \"league\": \"Premier League (Inglaterra)\", \"kickoff_utc\": \"2026-12-02T20:15:00Z\", \"market\": \"draw_no_bet\", \"selection\": \"home\", \"line\": null, \"odd\": 1.806, \"confianca\": 0.4570794175193649, \"requer_liquidacao_manual\": false}]",
-      "odd_total": 4.3782797499,
-      "stake": 10.0,
-      "status": "lost",
-      "payout": 0.0,
-      "settled_at": "2026-12-03 10:36:57",
-      "created_at": "2026-12-02 09:44:19",
-      "pernas": [
-        {
-          "fixture_id": 560665,
-          "jogo": "Chelsea FC vs Crystal Palace FC",
-          "league": "Premier League (Inglaterra)",
-          "kickoff_utc": "2026-12-02T19:30:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.27,
-          "confianca": 0.391556877579433,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 560663,
-          "jogo": "Liverpool FC vs Sunderland AFC",
-          "league": "Premier League (Inglaterra)",
-          "kickoff_utc": "2026-12-02T19:30:00Z",
-          "market": "1x2",
-          "selection": "home",
-          "line": null,
-          "odd": 1.303,
-          "confianca": 0.40967053444650603,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 564855,
-          "jogo": "Real Sociedad de Fútbol vs Real Madrid CF",
-          "league": "La Liga (Espanha)",
-          "kickoff_utc": "2026-12-02T18:00:00Z",
-          "market": "btts",
-          "selection": "yes",
-          "line": null,
-          "odd": 1.465,
-          "confianca": 0.33608969893422175,
-          "requer_liquidacao_manual": false
-        },
-        {
-          "fixture_id": 560670,
-          "jogo": "Newcastle United FC vs Manchester United FC",
-          "league": "Premier League (Inglaterra)",
-          "kickoff_utc": "2026-12-02T20:15:00Z",
-          "market": "draw_no_bet",
-          "selection": "home",
-          "line": null,
-          "odd": 1.806,
-          "confianca": 0.4570794175193649,
+          "confianca": 0.23341999999999996,
           "requer_liquidacao_manual": false
         }
       ]
     }
   ],
   "resumo": {
-    "total": 7,
-    "liquidadas": 7,
+    "total": 1,
+    "liquidadas": 1,
     "ganhas": 1,
-    "win_rate_pct": 14.29
+    "win_rate_pct": 100.0
   }
 }
